@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:28:37+0000",
+ "updated": "2026-12-17T08:31:13+0000",
  "scanned": 16343,
  "stores": [
   {
@@ -628,14 +628,12 @@
   "in_price_range": 4260,
   "has_style_code": 4260,
   "priced": 0,
-  "waiting_for_budget": 4220,
-  "no_stockx_match": 40,
+  "waiting_for_budget": 4260,
+  "no_stockx_match": 0,
   "too_few_sales": 0,
   "not_profitable": 0,
   "profitable": 0
  },
- "lookup_errors": {
-  "HTTP 401: {\n  \"error\": {\n    \"type\": \"user-or-token-not-found\",\n    \"message\": \"User was not found or authentication token is not valid\"\n  }\n}": 40
- },
+ "lookup_errors": {},
  "deals": []
 }
