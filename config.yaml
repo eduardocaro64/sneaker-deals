@@ -23,8 +23,8 @@ resale:
   input: {q: "{sku}", category: sneakers, maxItems: 3}
   cache_hours: 72         # each shoe is looked up at most once every 3 days
   miss_cache_hours: 72    # shoes with no StockX match are retried every 3 days
-  max_lookups_per_run: 150 # hard cap on paid lookups per scan
-  max_lookups_per_day: 400 # hard cap per day across all scans
+  max_lookups_per_run: 200 # hard cap on paid lookups per scan
+  max_lookups_per_day: 600 # hard cap per day across all scans
 
 # --- Stores to scan --------------------------------------------------------
 # Your big list lives in stores.txt (one 'Name | website' per line). The scanner works out which ones it can read.
