@@ -29,6 +29,7 @@ class Offer:
     brand: str = ""
     sizes: list = field(default_factory=list)
     image: str = ""
+    kind: str = ""             # the store's own product type, e.g. "Footwear"
 
     @property
     def discount_pct(self):
@@ -44,8 +45,8 @@ class Resale:
 
     @property
     def value(self):
-        # conservative: the lower of recent average and last sale
-        vals = [v for v in (self.avg_30d, self.last_sale) if v > 0]
+        # conservative: the lowest of recent average, last sale and the current lowest ask
+        vals = [v for v in (self.avg_30d, self.last_sale, self.lowest_ask) if v > 0]
         return min(vals) if vals else 0.0
 
 def to_dict(o):
@@ -289,7 +290,7 @@ def scan_shopify(cfg):
             imgs = p.get("images") or []
             out.append(Offer(store=name, title=p["title"], url=cfg["base_url"].rstrip("/") + "/products/" + handle,
                              price=price, compare_at=was, sku=sku, brand=p.get("vendor", ""),
-                             sizes=sizes, image=imgs[0]["src"] if imgs else ""))
+                             sizes=sizes, image=imgs[0]["src"] if imgs else "", kind=p.get("product_type") or ""))
     return out
 
 
@@ -656,6 +657,30 @@ def scan_all(cfg):
     print(f"Stores: {ok} readable of {len(status)} listed")
     return offers, status
 
+SHOE_KIND = re.compile(r"shoe|sneaker|footwear|boot|sandal|slide|clog", re.I)
+SHOE_WORDS = re.compile(r"\b(shoes?|sneakers?|dunk|jordan|air max|air force|air jordan|af1|yeezy|foam runner|slides?|sandals?|boots?|clogs?|"
+                        r"runner|trainer|samba|gazelle|campus|superstar|stan smith|forum|ultraboost|nmd|retro|low|mid|high|"
+                        r"cortez|pegasus|vomero|kayano|gel-|990|991|992|993|2002r|550|530|574|327|9060|clifton|bondi|cloud|chuck 70|old skool|sk8|slip-on|spizike|foamposite|kobe|lebron|kd \d|zoom)\b", re.I)
+NOT_SHOE = re.compile(r"\b(tee|t-shirt|shirt|hoodie|crewneck|sweatshirt|sweatpants|jacket|vest|pants?|shorts?|jeans?|jersey|hat|cap|beanie|"
+                      r"socks?|backpack|bag|duffel|tote|wallet|deck|wheels?|trucks?|bearings?|grip|helmet|gloves?|sunglasses|belt|"
+                      r"laces?|insoles?|cleaner|keychain|poster|sticker|skateboard|board|towel|bottle|watch|sweater|fleece|dress)\b", re.I)
+BRANDS = ("nike", "jordan", "adidas", "new balance", "asics", "yeezy", "puma", "reebok", "converse", "saucony", "hoka", "on ", "salomon", "vans")
+
+def is_shoe(o):
+    if SHOE_KIND.search(o.kind or ""):
+        return True
+    if o.kind and NOT_SHOE.search(o.kind):
+        return False
+    if NOT_SHOE.search(o.title) and not SHOE_WORDS.search(o.title):
+        return False
+    return bool(o.sku) or bool(SHOE_WORDS.search(o.title)) or bool(SHOE_KIND.search(o.title))
+
+def lookup_priority(o):
+    """Spend the limited StockX lookups on the most promising shoes first: sneaker brands, real discounts, real prices."""
+    b = (o.brand + " " + o.title).lower()
+    brand = 0 if any(x in b for x in BRANDS) else 1
+    return (brand, -min(o.discount_pct, 70) * min(o.price, 250))
+
 NOISE = re.compile(r"\b(mens?|womens?|kids?|boys?|girls?|lifestyle|running|basketball|casual|shoes?|sneakers?|footwear)\b", re.I)
 
 def search_title(o):
@@ -681,9 +706,12 @@ def evaluate(cfg, offers, provider):
     f, rel = cfg["filters"], {s["name"]: s.get("reliability", 6) for s in cfg["stores"]}
     by_name = {s["name"]: s for s in cfg["stores"]}
     out = []
-    n = dict(total=len(offers), discounted=0, in_price_range=0, has_style_code=0, priced=0,
+    n = dict(total=len(offers), not_shoes=0, discounted=0, in_price_range=0, has_style_code=0, priced=0,
              waiting_for_budget=0, no_stockx_match=0, too_few_sales=0, not_profitable=0)
-    for o in sorted(offers, key=lambda o: -o.discount_pct):   # deepest discounts first, so capped lookups go to the best
+    for o in sorted(offers, key=lookup_priority):   # best prospects first, so capped lookups go to the best
+        if not is_shoe(o):
+            n["not_shoes"] += 1
+            continue
         eff, ship, code, auto = checkout(o, by_name[o.store])
         was = o.compare_at if o.compare_at > o.price else 0
         disc = round((1 - eff / was) * 100) if was else 0
@@ -711,7 +739,7 @@ def evaluate(cfg, offers, provider):
         d = to_dict(o)
         d.update(stockx_url="https://stockx.com/search?s=" + quote(o.sku or o.title),
                  price_after_coupon=eff, coupon=code, coupon_auto=auto, shipping=ship,
-                 discount=disc, resale=round(res.value, 2), sales_30d=res.sales_30d, resale_verified=res.verified,
+                 discount=disc, resale=round(res.value, 2), last_sale=round(res.last_sale, 2), lowest_ask=round(res.lowest_ask, 2), sales_30d=res.sales_30d, resale_verified=res.verified,
                  profit=p, roi=roi, score=score(roi, res.sales_30d, disc, rel.get(o.store, 6)))
         out.append(d)
     print("Funnel: " + " | ".join(f"{k.replace('_', ' ')} {v}" for k, v in n.items()) + f" | profitable {len(out)}")
