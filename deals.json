@@ -1,5 +1,625 @@
 {
- "updated": "2026-12-17T05:21:41+0000",
- "scanned": 995,
+ "updated": "2026-12-17T08:06:21+0000",
+ "scanned": 16342,
+ "stores": [
+  {
+   "name": "Shoe Palace",
+   "status": "ok",
+   "items": 995,
+   "on_sale": 993
+  },
+  {
+   "name": "Kith",
+   "status": "ok",
+   "items": 811,
+   "on_sale": 2
+  },
+  {
+   "name": "Undefeated",
+   "status": "ok",
+   "items": 400,
+   "on_sale": 397
+  },
+  {
+   "name": "Bodega",
+   "status": "ok",
+   "items": 88,
+   "on_sale": 88
+  },
+  {
+   "name": "Concepts",
+   "status": "ok",
+   "items": 42,
+   "on_sale": 32
+  },
+  {
+   "name": "Extra Butter",
+   "status": "ok",
+   "items": 1000,
+   "on_sale": 964
+  },
+  {
+   "name": "Sneaker Politics",
+   "status": "ok",
+   "items": 999,
+   "on_sale": 998
+  },
+  {
+   "name": "Social Status",
+   "status": "ok",
+   "items": 473,
+   "on_sale": 463
+  },
+  {
+   "name": "Atmos USA",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Feature",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "A Ma Maniere",
+   "status": "ok",
+   "items": 249,
+   "on_sale": 28
+  },
+  {
+   "name": "Packer Shoes",
+   "status": "ok",
+   "items": 510,
+   "on_sale": 504
+  },
+  {
+   "name": "Sneakersnstuff",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "BAIT",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Lapstone and Hammer",
+   "status": "ok",
+   "items": 252,
+   "on_sale": 247
+  },
+  {
+   "name": "Oneness Boutique",
+   "status": "ok",
+   "items": 999,
+   "on_sale": 5
+  },
+  {
+   "name": "Burn Rubber",
+   "status": "ok",
+   "items": 89,
+   "on_sale": 88
+  },
+  {
+   "name": "Trophy Room",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Ubiq",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Rock City Kicks",
+   "status": "ok",
+   "items": 405,
+   "on_sale": 400
+  },
+  {
+   "name": "KicksCrew",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Nice Kicks",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Shiekh Shoes",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Kicks USA",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Culture Kings US",
+   "status": "ok",
+   "items": 1000,
+   "on_sale": 0
+  },
+  {
+   "name": "Wish Atlanta",
+   "status": "ok",
+   "items": 24,
+   "on_sale": 24
+  },
+  {
+   "name": "Notre",
+   "status": "ok",
+   "items": 219,
+   "on_sale": 162
+  },
+  {
+   "name": "Capsule",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Sneaker Junkies",
+   "status": "ok",
+   "items": 780,
+   "on_sale": 150
+  },
+  {
+   "name": "Hanon",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Si Sneakers",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Dtlr",
+   "status": "ok",
+   "items": 1000,
+   "on_sale": 901
+  },
+  {
+   "name": "Jimmy Jazz",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Foot Locker",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Hibbett",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Eastbay",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Stadium Goods",
+   "status": "ok",
+   "items": 377,
+   "on_sale": 312
+  },
+  {
+   "name": "Flight Club",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Karmaloop",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Sneaker Villa",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Slam Jam",
+   "status": "ok",
+   "items": 923,
+   "on_sale": 923
+  },
+  {
+   "name": "Dope Kicks",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Villa",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Laced Up",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Soleheaven",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Moda Operandi Sneakers",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Running Warehouse",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Fleet Feet",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Holabird Sports",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Road Runner Sports",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Brooks Running",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Hoka",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "On Running",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Saucony",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Altra",
+   "status": "ok",
+   "items": 32,
+   "on_sale": 28
+  },
+  {
+   "name": "Topo Athletic",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "New Balance",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "ASICS",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Vans",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Converse",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Puma",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Reebok",
+   "status": "ok",
+   "items": 999,
+   "on_sale": 999
+  },
+  {
+   "name": "Under Armour",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Skechers",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Allbirds",
+   "status": "ok",
+   "items": 290,
+   "on_sale": 177
+  },
+  {
+   "name": "Vessi",
+   "status": "ok",
+   "items": 165,
+   "on_sale": 0
+  },
+  {
+   "name": "Rothys",
+   "status": "ok",
+   "items": 634,
+   "on_sale": 220
+  },
+  {
+   "name": "Greats",
+   "status": "ok",
+   "items": 93,
+   "on_sale": 2
+  },
+  {
+   "name": "Koio",
+   "status": "ok",
+   "items": 106,
+   "on_sale": 89
+  },
+  {
+   "name": "Oofos",
+   "status": "ok",
+   "items": 10,
+   "on_sale": 10
+  },
+  {
+   "name": "Crocs",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Birkenstock",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Timberland",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Dr Martens",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Clarks",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Merrell",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Salomon",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Keen",
+   "status": "ok",
+   "items": 383,
+   "on_sale": 383
+  },
+  {
+   "name": "Teva",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "CCS",
+   "status": "ok",
+   "items": 1000,
+   "on_sale": 1000
+  },
+  {
+   "name": "Tactics",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Skate Warehouse",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Zumiez",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Tilly's",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Active Ride Shop",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Daddies Board Shop",
+   "status": "ok",
+   "items": 995,
+   "on_sale": 995
+  },
+  {
+   "name": "Nordstrom Rack",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "DSW",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Famous Footwear",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Shoe Carnival",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Finish Line",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "JD Sports",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Champs Sports",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Journeys",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Snipes USA",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Academy Sports",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Dick's Sporting Goods",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Rack Room Shoes",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Shoe Station",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Zappos",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "6pm",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Huckberry",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  },
+  {
+   "name": "Public Rec",
+   "status": "unreadable",
+   "items": 0,
+   "on_sale": 0
+  }
+ ],
  "deals": []
 }
