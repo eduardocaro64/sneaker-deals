@@ -6,7 +6,7 @@ filters:
   min_sales_30d: 8        # sold at least this many in 30 days (ignored when the data source has no sales counts)
   min_price: 40
   max_price: 400
-  require_sku: true       # only match on exact style code (avoids wrong-shoe matches)
+  require_sku: false      # false = also look up shoes that have no style code, by name (flagged "Check StockX match")
 
 # --- Marketplace costs: CHECK these against your current StockX seller level ---
 costs:
@@ -21,21 +21,27 @@ resale:
   actor: "rl1987/stockx-api-scraper"     # which Apify actor to call (owner/name)
   api_key_env: RESALE_API_KEY            # your Apify API token goes in this GitHub secret
   input: {q: "{sku}", category: sneakers, maxItems: 3}
-  cache_hours: 24         # each shoe is looked up at most once a day
+  cache_hours: 72         # each shoe is looked up at most once every 3 days
   miss_cache_hours: 72    # shoes with no StockX match are retried every 3 days
-  max_lookups_per_run: 60 # hard cap on paid lookups per scan
-  max_lookups_per_day: 150 # hard cap per day across all scans (about $0.04 each if the actor returns 50 rows)
+  max_lookups_per_run: 150 # hard cap on paid lookups per scan
+  max_lookups_per_day: 400 # hard cap per day across all scans
 
-# --- Stores to scan (add as many as you like) -------------------------------
+# --- Stores to scan --------------------------------------------------------
+# Your big list lives in stores.txt (one 'Name | website' per line). The scanner works out which ones it can read.
+store_list: stores.txt
+store_defaults: {reliability: 7, shipping: 9.00, auto_coupons: true, coupons: []}
+workers: 8                 # how many stores are scanned at the same time
+
+# Stores listed here get special settings (they win over the same name in stores.txt):
 stores:
   - name: "Shoe Palace"
     type: shopify
     base_url: "https://www.shoepalace.com"
-    collection: sale          # if the sale page doesn't load, change this to: all
+    collection: sale          # if you see good deals that don't show up, try: all
     reliability: 8
-    shipping: 8.00            # PLACEHOLDER: check what they charge at checkout and change it
-    auto_coupons: true        # reads codes from their homepage banner each scan
-    coupons: []               # add known codes here, e.g. - {code: TWENTY, amount: 25, min_spend: 100}
+    shipping: 8.00            # PLACEHOLDER: one of your carts showed $11.99, so check and change this
+    auto_coupons: true        # reads codes from their homepage and sale page banners on every scan
+    coupons: []               # known codes go here, e.g. - {code: 25OFF, pct: 25}. Remove a code when it expires
   # - name: "Awin Feed Store"
   #   type: feed
   #   feed_url: "https://productdata.awin.com/datafeed/download/apikey/YOURKEY/..."

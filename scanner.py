@@ -5,14 +5,16 @@ import json, time, pathlib
 import requests
 import sqlite3, time
 import os, requests
-import html as htmllib, re
+import html as htmllib, json, re
 import csv, io
 import json, os, re
 from urllib.parse import quote, urljoin
 import csv, pathlib
 import os
 import json, os, re, time
-import json, sys, time, pathlib, yaml
+import json, re, sys, time, pathlib, yaml, threading
+from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import urlparse
 from urllib.parse import quote
 
 # ---- models --------------------------------------------
@@ -72,20 +74,30 @@ def norm(sku):
 # ---- http ----------------------------------------------
 UA = "Mozilla/5.0 (compatible; PersonalDealScanner/1.0)"
 _last = {}
+_lock = threading.Lock()
+DELAY = 1.5     # seconds between requests to the same website
 
-def get_json(url, headers=None, delay=1.5):
+def get_json(url, headers=None, delay=None):
+    delay = DELAY if delay is None else delay
     if url.startswith("file:"):
-        p = pathlib.Path(url[5:])
-        return json.loads(p.read_text()) if p.exists() else None
+        p = pathlib.Path(url[5:].split("?")[0])
+        try:
+            return json.loads(p.read_text()) if p.exists() else None
+        except ValueError:
+            return None
     host = url.split("/")[2]
-    wait = delay - (time.time() - _last.get(host, 0))
-    if wait > 0:
-        time.sleep(wait)
-    _last[host] = time.time()
-    r = requests.get(url, headers={"User-Agent": UA, **(headers or {})}, timeout=20)
-    if r.status_code != 200:
+    with _lock:                                  # one website at a time gets polite spacing, even with many threads
+        t = max(_last.get(host, 0) + delay, time.time())
+        _last[host] = t
+    if t > time.time():
+        time.sleep(t - time.time())
+    try:
+        r = requests.get(url, headers={"User-Agent": UA, **(headers or {})}, timeout=20)
+        if r.status_code != 200:
+            return None
+        return r.json()
+    except Exception:                            # blocked, timeout, or not JSON
         return None
-    return r.json()
 
 def get_text(url, headers=None):
     if url.startswith("file:"):
@@ -147,7 +159,7 @@ def push(cfg, deals):
 STOP = {"FREE", "SHIPPING", "CHECKOUT", "ORDER", "ORDERS", "ONLINE", "TODAY", "SAVE", "ONLY", "SALE",
         "OFF", "MEMBERS", "EMAIL", "ENTER", "APPLIED", "AUTOMATICALLY", "DISCOUNT", "PROMO", "CODE", "WITH"}
 CODE_RES = [
-    re.compile(r"\b(?:promo\s+|coupon\s+|discount\s+)?code\s*[:\-]?\s*[\"'“”‘’]?([A-Za-z0-9]{4,20})\b", re.I),
+    re.compile(r"\b(?:promo\s+|coupon\s+|discount\s+)?code\s*[:\-]?\s*[\"'“”‘’]?([A-Za-z0-9_]{4,20})\b", re.I),
     re.compile(r"\buse\s+[\"'“”‘’]?([A-Z0-9]{4,20})\b"),
 ]
 AMOUNT = re.compile(r"\$\s?(\d+(?:\.\d+)?)\s*off", re.I)
@@ -159,6 +171,28 @@ def visible_text(page):
     page = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", page, flags=re.S | re.I)
     return re.sub(r"\s+", " ", htmllib.unescape(re.sub(r"<[^>]+>", " ", page)))
 
+def script_text(page):
+    """Banner text that themes and apps keep inside <script> JSON rather than in the visible HTML."""
+    out = []
+    for m in re.finditer(r"<script[^>]*>(.*?)</script>", page, re.S | re.I):
+        for raw in re.findall(r'"((?:[^"\\]|\\.){10,300})"', m.group(1)):
+            if re.search(r"code", raw, re.I) and re.search(r"off", raw, re.I):
+                try:
+                    raw = json.loads('"' + raw + '"')
+                except ValueError:
+                    pass
+                out.append(visible_text(raw))
+    return " | ".join(out)
+
+INFER = [re.compile(r"(?<![0-9])(\d{1,2})(?:OFF|PCT|PERCENT)"), re.compile(r"(?:OFF|SAVE)(\d{1,2})(?![0-9])")]
+
+def inferred_pct(code):
+    for rx in INFER:
+        m = rx.search(code.upper())
+        if m and 5 <= int(m.group(1)) <= 60:
+            return float(m.group(1))
+    return 0.0
+
 def segment(text, a, b):
     """The banner phrase around a match, bounded by | . ! so one code never borrows another's amount."""
     start = max([d.end() for d in SPLIT.finditer(text, 0, a)] or [0])
@@ -169,48 +203,59 @@ def parse(text):
     found = {}
     for rx in CODE_RES:
         for m in rx.finditer(text):
-            code = m.group(1)
-            if code != code.upper() or code in STOP or not re.search(r"[A-Z]", code):
+            raw = m.group(1)
+            code = raw.upper()
+            if code in STOP or not re.search(r"[A-Z]", code) or not (raw == code or re.search(r"\d", raw)):
                 continue
             win = segment(text, m.start(), m.end())
             amt, pct, mn = AMOUNT.search(win), PCT.search(win), MIN.search(win)
-            if not (amt or pct):
-                continue
             c = {"code": code, "auto": True}
             if amt:
                 c["amount"] = float(amt.group(1))
-            elif int(pct.group(1)) <= 60:
+            elif pct and int(pct.group(1)) <= 60:
                 c["pct"] = float(pct.group(1))
+            elif inferred_pct(code):
+                c["pct"] = inferred_pct(code)       # e.g. 25OFF
             else:
                 continue
             if mn:
                 c["min_spend"] = float(mn.group(1) or mn.group(2))
-            if code not in found:
-                found[code] = c
+            found.setdefault(code, c)
     return list(found.values())
 
+def pages_to_read(store):
+    base = (store.get("homepage_url") or store.get("base_url") or "").rstrip("/")
+    pages = [store.get("homepage_url") or base or (store.get("pages") or [""])[0]]
+    if store.get("type") == "shopify" and not store.get("homepage_url"):
+        pages.append(f"{base}/collections/{store.get('collection', 'sale')}")   # sale pages often carry their own banner
+    pages += store.get("coupon_pages", [])                                      # any extra page you want checked
+    return [p for p in pages if p]
+
 def detect(store):
-    """Coupons currently advertised on this store's homepage; [] on any failure."""
-    try:
-        url = store.get("homepage_url") or store.get("base_url") or (store.get("pages") or [""])[0]
-        tpl = store.get("fetch_url")
-        if tpl and not store.get("homepage_url"):
-            from urllib.parse import quote
-            import os
-            url = tpl.format(url=quote(url, safe=""), key=os.environ.get(store.get("api_key_env", "SCRAPER_API_KEY"), ""))
-        return parse(visible_text(get_text(url)))
-    except Exception:
-        return []
+    """Coupons currently advertised on this store's pages; [] on any failure."""
+    texts = []
+    for url in pages_to_read(store):
+        try:
+            tpl = store.get("fetch_url")
+            if tpl and not store.get("homepage_url"):
+                from urllib.parse import quote
+                import os
+                url = tpl.format(url=quote(url, safe=""), key=os.environ.get(store.get("api_key_env", "SCRAPER_API_KEY"), ""))
+            page = get_text(url)
+            texts += [visible_text(page), script_text(page)]
+        except Exception:
+            continue
+    return parse(" | ".join(t for t in texts if t))
 
 def add_auto_coupons(cfg):
-    for s in cfg["stores"]:
-        if s["type"] == "feed" or not s.get("auto_coupons", True):
-            continue
-        found = detect(s)
+    stores = [s for s in cfg["stores"] if s["type"] != "feed" and s.get("auto_coupons", True) and not s.get("unreadable")]
+    with ThreadPoolExecutor(max_workers=cfg.get("workers", 8)) as ex:
+        results = list(ex.map(detect, stores))
+    for s, found in zip(stores, results):
         known = {c["code"] for c in s.get("coupons", [])}
         s["coupons"] = s.get("coupons", []) + [c for c in found if c["code"] not in known]
         if found:
-            print(f"  {s['name']}: banner codes {', '.join(c['code'] for c in found)}")
+            print(f"  {s['name']}: banner codes " + ", ".join(c["code"] for c in found))
 
 
 # ---- sources/shopify -----------------------------------
@@ -218,12 +263,13 @@ def scan_shopify(cfg):
     name = cfg["name"]
     tpl = cfg.get("products_url") or cfg["base_url"].rstrip("/") + "/collections/{collection}/products.json?limit=250&page={page}"
     collection = cfg.get("collection", "sale")
-    out = []
+    out, seen_handles = [], set()
     for page in range(1, cfg.get("max_pages", 4) + 1):
         data = get_json(tpl.format(collection=collection, page=page))
-        prods = (data or {}).get("products") or []
+        prods = [p for p in ((data or {}).get("products") or []) if p.get("handle") not in seen_handles]
         if not prods:
             break
+        seen_handles.update(p.get("handle") for p in prods)
         for p in prods:
             sizes, price, was = [], None, 0.0
             for v in p.get("variants", []):
@@ -405,8 +451,8 @@ AVG_KEYS = ("annualAveragePrice", "averagePrice", "avgPrice", "annual_average_pr
 ASK_KEYS = ("lowestAsk", "lowest_ask")
 S72_KEYS = ("salesLast72Hours", "sales72h", "salesLast72h", "sales_last_72_hours", "last72HoursSales")
 ANNUAL_KEYS = ("annualSalesCount", "annual_sales_count", "salesCount")
-NAME_KEYS = ("name", "title", "productName")
-STOP = {"the", "and", "mens", "womens", "men", "women", "shoe", "shoes", "sneaker", "sneakers", "nike", "adidas", "retro"}
+RESALE_NAME_KEYS = ("name", "title", "productName")
+NAME_STOP = {"the", "and", "mens", "womens", "men", "women", "shoe", "shoes", "sneaker", "sneakers", "nike", "adidas", "retro"}
 
 def _fill(o, sku):
     if isinstance(o, str):
@@ -430,7 +476,7 @@ def _val(it, keys):
 
 def _tokens(text, drop=""):
     text = re.sub(re.escape(drop), " ", text or "", flags=re.I) if drop else (text or "")
-    return {w for w in re.findall(r"[a-z0-9]+", text.lower()) if len(w) >= 2 and w not in STOP}
+    return {w for w in re.findall(r"[a-z0-9]+", text.lower()) if len(w) >= 2 and w not in NAME_STOP}
 
 def pick(items, sku, title):
     """Choose the result that is the same shoe. Returns (item, verified); verified=True means the style code matched exactly."""
@@ -441,7 +487,7 @@ def pick(items, sku, title):
                 return it, True
     want = _tokens(title, sku)
     for it in items:
-        name = next((it[k] for k in NAME_KEYS if isinstance(it.get(k), str)), "")
+        name = next((it[k] for k in RESALE_NAME_KEYS if isinstance(it.get(k), str)), "")
         if len(want & _tokens(name)) >= 3:
             return it, False
     return None, False
@@ -491,10 +537,13 @@ class ApifyProvider:
 
     def lookup(self, sku, title):
         key = norm(sku) or (title or "").lower()
+        self.reason = ""
         hit, res = self._cached(key)
         if hit:
+            self.reason = "cache"
             return res
         if self.calls >= self.budget or self.today >= self.daily_cap:
+            self.reason = "budget"
             return None                      # over budget: skip for now, picked up on a later run
         self.calls += 1
         self.today += 1
@@ -503,13 +552,15 @@ class ApifyProvider:
             self.conn.commit()
         try:
             r = requests.post(f"https://api.apify.com/v2/acts/{self.actor}/run-sync-get-dataset-items",
-                              params={"token": self.token}, json=_fill(self.cfg["input"], sku or title), timeout=300)
+                              params={"token": self.token}, json=_fill(self.cfg["input"], sku if "-" in (sku or "") else title), timeout=300)
             if r.status_code not in (200, 201):
                 print(f"  resale lookup failed ({r.status_code}) for {sku or title}")
+                self.reason = "error"
                 return None                  # failures are not cached, so they retry next run
             items = r.json()
         except Exception as e:
             print(f"  resale lookup error for {sku or title}: {e}")
+            self.reason = "error"
             return None
         it, verified = pick(items if isinstance(items, list) else [], sku, title)
         res = to_resale(it, verified) if it else None
@@ -521,16 +572,98 @@ class ApifyProvider:
 SOURCES = {"shopify": scan_shopify, "feed": scan_feed, "scrape": scan_scrape}
 PROVIDERS = {"csv": CsvProvider, "api": ApiProvider, "apify": ApifyProvider}
 
-def scan_all(cfg):
-    offers = []
-    for s in cfg["stores"]:
+# ---- store list + discovery ----------------------------
+SALE_PAGES = ["sale", "sales", "clearance", "outlet", "markdown", "last-chance", "final-sale", "all-sale"]
+RECHECK_DAYS = 7      # a store that could not be read is probed again after this long
+
+def load_list(path, defaults=None):
+    """stores.txt: one 'Name | https://site.com' per line. # starts a comment. Duplicate websites are dropped."""
+    p = pathlib.Path(path)
+    out, hosts = [], set()
+    if not p.exists():
+        return out
+    for line in p.read_text().splitlines():
+        line = line.split("#")[0].strip()
+        if "|" not in line:
+            continue
+        name, url = [x.strip() for x in line.split("|", 1)]
+        u = urlparse(url)
+        key = (u.netloc.lower().removeprefix("www."), u.path.rstrip("/"))
+        if not name or not url.startswith("http") or key in hosts:
+            continue
+        hosts.add(key)
+        out.append({"name": name, "type": "shopify", "base_url": url.rstrip("/"), "discover": True, **(defaults or {})})
+    return out
+
+def _has_products(data):
+    return bool(data and data.get("products"))
+
+def probe(store):
+    """Work out how to read a store. Returns {'collection': 'sale'} / {'products_url': ...} or {} if unreadable."""
+    base = store["base_url"].rstrip("/")
+    if not _has_products(get_json(f"{base}/products.json?limit=1")):
+        return {}                                       # not a Shopify shop, or it blocks us
+    for c in SALE_PAGES:
+        if _has_products(get_json(f"{base}/collections/{c}/products.json?limit=1")):
+            return {"collection": c}
+    return {"products_url": base + "/products.json?limit=250&page={page}"}   # no sale page: read everything, keep what is marked down
+
+def discover(stores, conn):
+    """Fill in how to read each listed store, remembering the answer so later scans skip the probing."""
+    conn.execute("CREATE TABLE IF NOT EXISTS storetype(url TEXT PRIMARY KEY, info TEXT, checked REAL)")
+    todo = []
+    for s in stores:
+        if not s.get("discover"):
+            continue
+        row = conn.execute("SELECT info, checked FROM storetype WHERE url=?", (s["base_url"],)).fetchone()
+        info = json.loads(row[0]) if row else None
+        fresh = row and (info or time.time() - row[1] < RECHECK_DAYS * 86400)
+        if fresh:
+            s.update(info or {"unreadable": True})
+        else:
+            todo.append(s)
+    def work(s):
         try:
-            found = SOURCES[s["type"]](s)
-            print(f"  {s['name']}: {len(found)} items")
+            return s, probe(s)
+        except Exception:
+            return s, {}
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        for s, info in ex.map(work, todo):
+            conn.execute("INSERT OR REPLACE INTO storetype VALUES(?,?,?)", (s["base_url"], json.dumps(info), time.time()))
+            s.update(info or {"unreadable": True})
+    conn.commit()
+
+def scan_one(s):
+    if s.get("unreadable"):
+        return [], {"name": s["name"], "status": "unreadable", "items": 0, "on_sale": 0}
+    try:
+        found = SOURCES[s["type"]](s)
+    except Exception as e:
+        print(f"  {s['name']}: FAILED ({e})", file=sys.stderr)
+        return [], {"name": s["name"], "status": "error", "items": 0, "on_sale": 0}
+    on_sale = sum(1 for o in found if o.compare_at > o.price)
+    return found, {"name": s["name"], "status": "ok" if found else "empty", "items": len(found), "on_sale": on_sale}
+
+def scan_all(cfg):
+    """Scan every store in parallel (each website still gets polite spacing). Returns (offers, per-store status)."""
+    offers, status = [], []
+    with ThreadPoolExecutor(max_workers=cfg.get("workers", 8)) as ex:
+        for found, st in ex.map(scan_one, cfg["stores"]):
             offers += found
-        except Exception as e:           # one broken store must not stop the run
-            print(f"  {s['name']}: FAILED ({e})", file=sys.stderr)
-    return offers
+            status.append(st)
+            print(f"  {st['name']}: {st['status']}" + (f", {st['items']} items, {st['on_sale']} on sale" if st["items"] else ""))
+    ok = sum(1 for st in status if st["items"])
+    print(f"Stores: {ok} readable of {len(status)} listed")
+    return offers, status
+
+NOISE = re.compile(r"\b(mens?|womens?|kids?|boys?|girls?|lifestyle|running|basketball|casual|shoes?|sneakers?|footwear)\b", re.I)
+
+def search_title(o):
+    """A StockX-friendly name for shoes with no style code: brand + model + colorway, minus store filler words."""
+    t = NOISE.sub(" ", re.sub(r"[()/]", " ", o.title))
+    t = re.sub(r"\s+", " ", t).strip()
+    b = o.brand or ""
+    return t if (not b or b.lower() in t.lower()) else f"{b} {t}"
 
 def checkout(o, store):
     """Best single coupon (codes don't stack) plus shipping. Returns (price after coupon, shipping, code, auto_detected)."""
@@ -548,19 +681,32 @@ def evaluate(cfg, offers, provider):
     f, rel = cfg["filters"], {s["name"]: s.get("reliability", 6) for s in cfg["stores"]}
     by_name = {s["name"]: s for s in cfg["stores"]}
     out = []
+    n = dict(total=len(offers), discounted=0, in_price_range=0, has_style_code=0, priced=0,
+             waiting_for_budget=0, no_stockx_match=0, too_few_sales=0, not_profitable=0)
     for o in sorted(offers, key=lambda o: -o.discount_pct):   # deepest discounts first, so capped lookups go to the best
         eff, ship, code, auto = checkout(o, by_name[o.store])
         was = o.compare_at if o.compare_at > o.price else 0
         disc = round((1 - eff / was) * 100) if was else 0
         if disc < f["min_discount"]:
             continue
+        n["discounted"] += 1
         if not (f["min_price"] <= eff <= f["max_price"]):
             continue
-        res = provider.lookup(o.sku, o.title) if (o.sku or not f["require_sku"]) else None
-        if not res or res.value <= 0 or 0 <= res.sales_30d < f["min_sales_30d"]:
+        n["in_price_range"] += 1
+        if f["require_sku"] and not o.sku:
+            continue
+        n["has_style_code"] += 1
+        res = provider.lookup(o.sku, search_title(o))
+        if not res or res.value <= 0:
+            n["waiting_for_budget" if getattr(provider, "reason", "") == "budget" else "no_stockx_match"] += 1
+            continue
+        n["priced"] += 1
+        if 0 <= res.sales_30d < f["min_sales_30d"]:
+            n["too_few_sales"] += 1
             continue
         p, roi = profit(eff, res.value, cfg["costs"], ship)
         if p < f["min_profit"] or roi < f["min_roi"]:
+            n["not_profitable"] += 1
             continue
         d = to_dict(o)
         d.update(stockx_url="https://stockx.com/search?s=" + quote(o.sku or o.title),
@@ -568,14 +714,21 @@ def evaluate(cfg, offers, provider):
                  discount=disc, resale=round(res.value, 2), sales_30d=res.sales_30d, resale_verified=res.verified,
                  profit=p, roi=roi, score=score(roi, res.sales_30d, disc, rel.get(o.store, 6)))
         out.append(d)
+    print("Funnel: " + " | ".join(f"{k.replace('_', ' ')} {v}" for k, v in n.items()) + f" | profitable {len(out)}")
     return sorted(out, key=lambda d: d["score"], reverse=True)
 
 def main(path="config.yaml"):
     cfg = yaml.safe_load(open(path))
-    print("Scanning stores...")
-    offers = scan_all(cfg)
-    add_auto_coupons(cfg)
     conn = connect(cfg.get("db_path", "deals.sqlite"))
+    if cfg.get("store_list"):
+        named = {s["name"] for s in cfg.get("stores", [])}
+        cfg["stores"] = cfg.get("stores", []) + [s for s in load_list(cfg["store_list"], cfg.get("store_defaults"))
+                                                 if s["name"] not in named]
+    print(f"Finding out how to read {len(cfg['stores'])} stores...")
+    discover(cfg["stores"], conn)
+    print("Scanning stores...")
+    offers, status = scan_all(cfg)
+    add_auto_coupons(cfg)
     provider = PROVIDERS[cfg["resale"]["type"]](cfg["resale"], conn)
     deals = evaluate(cfg, offers, provider)
     fresh = [d for d in deals if is_new_or_dropped(conn, d["url"], d["price"])]
@@ -585,7 +738,7 @@ def main(path="config.yaml"):
     conn.commit()
     out = pathlib.Path(cfg.get("output", "site/deals.json"))
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps({"updated": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "scanned": len(offers), "deals": deals}, indent=1))
+    out.write_text(json.dumps({"updated": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "scanned": len(offers), "stores": status, "deals": deals}, indent=1))
     print(f"{len(offers)} scanned, {len(deals)} profitable, {len(fresh)} new alerts -> {out}")
 
 if __name__ == "__main__":

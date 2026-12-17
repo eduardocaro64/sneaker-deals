@@ -1,0 +1,110 @@
+# One store per line:  Name | https://website
+# The scanner checks which ones it can read and shows the result on your site. Unreadable ones are skipped.
+# Sneaker boutiques
+Shoe Palace | https://www.shoepalace.com
+Kith | https://kith.com
+Undefeated | https://undefeated.com
+Bodega | https://bdgastore.com
+Concepts | https://cncpts.com
+Extra Butter | https://extrabutterny.com
+Sneaker Politics | https://sneakerpolitics.com
+Social Status | https://socialstatuspgh.com
+Atmos USA | https://atmosusa.com
+Feature | https://featureelpaso.com
+A Ma Maniere | https://www.a-ma-maniere.com
+Packer Shoes | https://packershoes.com
+Sneakersnstuff | https://www.sneakersnstuff.com
+BAIT | https://www.baitme.com
+Lapstone and Hammer | https://lapstoneandhammer.com
+Oneness Boutique | https://onenessboutique.com
+Burn Rubber | https://burnrubbersneakers.com
+Trophy Room | https://trophyroomstore.com
+Ubiq | https://ubiqlife.com
+Rock City Kicks | https://rockcitykicks.com
+KicksCrew | https://www.kickscrew.com
+Nice Kicks | https://shop.nicekicks.com
+Shiekh Shoes | https://www.shiekh.com
+Kicks USA | https://www.kicksusa.com
+Culture Kings US | https://www.culturekings.com
+Wish Atlanta | https://wishatl.com
+Notre | https://www.notre-shop.com
+Capsule | https://capsuleshops.com
+Sneaker Junkies | https://sneakerjunkiesusa.com
+Hanon | https://hanon-shop.com
+Si Sneakers | https://sisneakers.com
+Dtlr | https://www.dtlr.com
+Jimmy Jazz | https://www.jimmyjazz.com
+Foot Locker | https://www.footlocker.com
+Hibbett | https://www.hibbett.com
+Eastbay | https://www.eastbay.com
+Stadium Goods | https://www.stadiumgoods.com
+Flight Club | https://www.flightclub.com
+Karmaloop | https://www.karmaloop.com
+Sneaker Villa | https://sneakervilla.com
+Slam Jam | https://slamjam.com
+Dope Kicks | https://dopekicks.com
+Villa | https://villa.com
+Laced Up | https://lacedupsneakers.com
+Soleheaven | https://soleheaven.com
+Moda Operandi Sneakers | https://www.modaoperandi.com
+# Running and performance
+Running Warehouse | https://www.runningwarehouse.com
+Fleet Feet | https://www.fleetfeet.com
+Holabird Sports | https://www.holabirdsports.com
+Road Runner Sports | https://www.roadrunnersports.com
+Brooks Running | https://www.brooksrunning.com
+Hoka | https://www.hoka.com
+On Running | https://www.on.com
+Saucony | https://www.saucony.com
+Altra | https://www.altrarunning.com
+Topo Athletic | https://www.topoathletic.com
+# Brand and direct stores
+New Balance | https://www.newbalance.com
+ASICS | https://www.asics.com
+Vans | https://www.vans.com
+Converse | https://www.converse.com
+Puma | https://us.puma.com
+Reebok | https://www.reebok.com
+Under Armour | https://www.underarmour.com
+Skechers | https://www.skechers.com
+Allbirds | https://www.allbirds.com
+Vessi | https://vessi.com
+Rothys | https://rothys.com
+Greats | https://greats.com
+Koio | https://www.koio.co
+Oofos | https://www.oofos.com
+Crocs | https://www.crocs.com
+Birkenstock | https://www.birkenstock.com
+Timberland | https://www.timberland.com
+Dr Martens | https://www.drmartens.com
+Clarks | https://www.clarksusa.com
+Merrell | https://www.merrell.com
+Salomon | https://www.salomon.com
+Keen | https://www.keenfootwear.com
+Teva | https://www.teva.com
+# Skate
+CCS | https://www.ccs.com
+Tactics | https://www.tactics.com
+Skate Warehouse | https://www.skatewarehouse.com
+Zumiez | https://www.zumiez.com
+Tilly's | https://www.tillys.com
+Active Ride Shop | https://www.activerideshop.com
+Daddies Board Shop | https://www.daddiesboardshop.com
+# Department and discount
+Nordstrom Rack | https://www.nordstromrack.com
+DSW | https://www.dsw.com
+Famous Footwear | https://www.famousfootwear.com
+Shoe Carnival | https://www.shoecarnival.com
+Finish Line | https://www.finishline.com
+JD Sports | https://www.jdsports.com
+Champs Sports | https://www.champssports.com
+Journeys | https://www.journeys.com
+Snipes USA | https://www.snipesusa.com
+Academy Sports | https://www.academy.com
+Dick's Sporting Goods | https://www.dickssportinggoods.com
+Rack Room Shoes | https://www.rackroomshoes.com
+Shoe Station | https://www.shoestation.com
+Zappos | https://www.zappos.com
+6pm | https://www.6pm.com
+Huckberry | https://huckberry.com
+Public Rec | https://www.publicrec.com
