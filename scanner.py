@@ -510,6 +510,7 @@ class ApifyProvider:
         self.budget = cfg.get("max_lookups_per_run", 60)
         self.daily_cap = cfg.get("max_lookups_per_day", 150)
         self.calls = 0
+        self.errors = {}                     # what went wrong with StockX lookups this run, shown on the site
         self.day = time.strftime("%Y-%m-%d", time.gmtime())
         self.today = 0
         if conn:
@@ -555,12 +556,15 @@ class ApifyProvider:
             r = requests.post(f"https://api.apify.com/v2/acts/{self.actor}/run-sync-get-dataset-items",
                               params={"token": self.token}, json=_fill(self.cfg["input"], sku if "-" in (sku or "") else title), timeout=300)
             if r.status_code not in (200, 201):
-                print(f"  resale lookup failed ({r.status_code}) for {sku or title}")
+                print(f"  resale lookup failed ({r.status_code}) for {sku or title}: {r.text[:200]}")
+                msg = f"HTTP {r.status_code}: {r.text[:140]}"
+                self.errors[msg] = self.errors.get(msg, 0) + 1
                 self.reason = "error"
                 return None                  # failures are not cached, so they retry next run
             items = r.json()
         except Exception as e:
             print(f"  resale lookup error for {sku or title}: {e}")
+            self.errors[str(e)[:140]] = self.errors.get(str(e)[:140], 0) + 1
             self.reason = "error"
             return None
         it, verified = pick(items if isinstance(items, list) else [], sku, title)
@@ -702,6 +706,8 @@ def checkout(o, store):
     ship = 0.0 if best >= store.get("free_shipping_over", 1e9) else store.get("shipping", 0.0)
     return round(best, 2), ship, code, auto
 
+LAST = {}
+
 def evaluate(cfg, offers, provider):
     f, rel = cfg["filters"], {s["name"]: s.get("reliability", 6) for s in cfg["stores"]}
     by_name = {s["name"]: s for s in cfg["stores"]}
@@ -742,7 +748,9 @@ def evaluate(cfg, offers, provider):
                  discount=disc, resale=round(res.value, 2), last_sale=round(res.last_sale, 2), lowest_ask=round(res.lowest_ask, 2), sales_30d=res.sales_30d, resale_verified=res.verified,
                  profit=p, roi=roi, score=score(roi, res.sales_30d, disc, rel.get(o.store, 6)))
         out.append(d)
+    LAST["funnel"] = dict(n, profitable=0)
     print("Funnel: " + " | ".join(f"{k.replace('_', ' ')} {v}" for k, v in n.items()) + f" | profitable {len(out)}")
+    LAST["funnel"]["profitable"] = len(out)
     return sorted(out, key=lambda d: d["score"], reverse=True)
 
 def main(path="config.yaml"):
@@ -766,7 +774,8 @@ def main(path="config.yaml"):
     conn.commit()
     out = pathlib.Path(cfg.get("output", "site/deals.json"))
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps({"updated": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "scanned": len(offers), "stores": status, "deals": deals}, indent=1))
+    out.write_text(json.dumps({"updated": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "scanned": len(offers), "stores": status, "funnel": LAST.get("funnel", {}),
+                                 "lookup_errors": getattr(provider, "errors", {}), "deals": deals}, indent=1))
     print(f"{len(offers)} scanned, {len(deals)} profitable, {len(fresh)} new alerts -> {out}")
 
 if __name__ == "__main__":

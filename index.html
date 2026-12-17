@@ -88,6 +88,12 @@ input[type=range]{padding:0;accent-color:var(--accent);height:34px;width:150px;m
 <div class="grid" id="grid"></div>
 
 <section class="how">
+  <h3>What the last scan did</h3>
+  <p>Shows where shoes dropped out, step by step.</p>
+  <ul class="flow" id="funnelList"></ul>
+</section>
+
+<section class="how">
   <h3>Stores <span id="storeSum" style="font-family:var(--mono);font-size:.8rem;color:var(--muted)"></span></h3>
   <p>Every store the scanner tried on its last run. Stores it can't read are skipped until it re-checks them.</p>
   <ul class="flow" id="storeList"></ul>
@@ -110,6 +116,10 @@ function load(){
     var brands=["All"].concat(Array.from(new Set(D.map(function(d){return d.brand}).filter(Boolean))));
     $("brands").innerHTML=brands.map(function(b){return '<button class="chip" data-b="'+esc(b)+'" aria-pressed="'+(b==="All")+'">'+esc(b)+'</button>'}).join("");
     SS=j.stores||[];
+    var F=j.funnel||{},E=j.lookup_errors||{},lab={total:"Items scanned",not_shoes:"Skipped (not shoes)",discounted:"Discounted enough",in_price_range:"In your price range",has_style_code:"Passed style-code rule",priced:"Found on StockX",waiting_for_budget:"Waiting for lookup limit",no_stockx_match:"No StockX match",too_few_sales:"Too few sales",not_profitable:"Not profitable enough",profitable:"Profitable deals"};
+    var fl=Object.keys(lab).filter(function(k){return F[k]!==undefined}).map(function(k){return '<li><strong>'+lab[k]+'</strong>'+F[k]+'</li>'}).join("");
+    Object.keys(E).forEach(function(k){fl+='<li><strong>StockX lookup problem ('+E[k]+'x)</strong>'+esc(k)+'</li>'});
+    $("funnelList").innerHTML=fl;
     var names=SS.filter(function(s){return s.items>0}).map(function(s){return s.name});
     D.forEach(function(d){if(names.indexOf(d.store)<0)names.push(d.store)});
     var stores=["All"].concat(names.sort());
