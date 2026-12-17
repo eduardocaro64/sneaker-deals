@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T08:39:33+0000",
- "scanned": 16343,
+ "updated": "2026-12-17T12:43:03+0000",
+ "scanned": 16342,
  "stores": [
   {
    "name": "Shoe Palace",
@@ -11,7 +11,7 @@
   {
    "name": "Kith",
    "status": "ok",
-   "items": 811,
+   "items": 810,
    "on_sale": 2
   },
   {
@@ -41,8 +41,8 @@
   {
    "name": "Sneaker Politics",
    "status": "ok",
-   "items": 999,
-   "on_sale": 998
+   "items": 1000,
+   "on_sale": 999
   },
   {
    "name": "Social Status",
@@ -71,8 +71,8 @@
   {
    "name": "Packer Shoes",
    "status": "ok",
-   "items": 510,
-   "on_sale": 504
+   "items": 509,
+   "on_sale": 503
   },
   {
    "name": "Sneakersnstuff",
@@ -192,7 +192,7 @@
    "name": "Dtlr",
    "status": "ok",
    "items": 1000,
-   "on_sale": 901
+   "on_sale": 898
   },
   {
    "name": "Jimmy Jazz",
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 923,
-   "on_sale": 923
+   "items": 924,
+   "on_sale": 924
   },
   {
    "name": "Dope Kicks",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 384,
-   "on_sale": 384
+   "items": 383,
+   "on_sale": 383
   },
   {
    "name": "Teva",
@@ -622,20 +622,18 @@
   }
  ],
  "funnel": {
-  "total": 16343,
-  "not_shoes": 9783,
+  "total": 16342,
+  "not_shoes": 9780,
   "discounted": 5089,
   "in_price_range": 4260,
   "has_style_code": 4260,
   "priced": 0,
-  "waiting_for_budget": 4060,
-  "no_stockx_match": 200,
+  "waiting_for_budget": 4260,
+  "no_stockx_match": 0,
   "too_few_sales": 0,
   "not_profitable": 0,
   "profitable": 0
  },
- "lookup_errors": {
-  "HTTP 401: {\n  \"error\": {\n    \"type\": \"user-or-token-not-found\",\n    \"message\": \"User was not found or authentication token is not valid\"\n  }\n}": 200
- },
+ "lookup_errors": {},
  "deals": []
 }
