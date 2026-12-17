@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17T12:43:03+0000",
- "scanned": 16342,
+ "updated": "2026-12-17T19:37:53+0000",
+ "scanned": 16338,
  "stores": [
   {
    "name": "Shoe Palace",
    "status": "ok",
-   "items": 995,
-   "on_sale": 993
+   "items": 996,
+   "on_sale": 994
   },
   {
    "name": "Kith",
@@ -17,8 +17,8 @@
   {
    "name": "Undefeated",
    "status": "ok",
-   "items": 400,
-   "on_sale": 397
+   "items": 399,
+   "on_sale": 396
   },
   {
    "name": "Bodega",
@@ -65,14 +65,14 @@
   {
    "name": "A Ma Maniere",
    "status": "ok",
-   "items": 249,
+   "items": 248,
    "on_sale": 28
   },
   {
    "name": "Packer Shoes",
    "status": "ok",
-   "items": 509,
-   "on_sale": 503
+   "items": 508,
+   "on_sale": 502
   },
   {
    "name": "Sneakersnstuff",
@@ -95,7 +95,7 @@
   {
    "name": "Oneness Boutique",
    "status": "ok",
-   "items": 999,
+   "items": 998,
    "on_sale": 5
   },
   {
@@ -119,8 +119,8 @@
   {
    "name": "Rock City Kicks",
    "status": "ok",
-   "items": 405,
-   "on_sale": 400
+   "items": 404,
+   "on_sale": 399
   },
   {
    "name": "KicksCrew",
@@ -161,8 +161,8 @@
   {
    "name": "Notre",
    "status": "ok",
-   "items": 219,
-   "on_sale": 162
+   "items": 215,
+   "on_sale": 164
   },
   {
    "name": "Capsule",
@@ -222,7 +222,7 @@
    "name": "Stadium Goods",
    "status": "ok",
    "items": 377,
-   "on_sale": 312
+   "on_sale": 313
   },
   {
    "name": "Flight Club",
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 924,
-   "on_sale": 924
+   "items": 925,
+   "on_sale": 925
   },
   {
    "name": "Dope Kicks",
@@ -371,8 +371,8 @@
   {
    "name": "Reebok",
    "status": "ok",
-   "items": 999,
-   "on_sale": 999
+   "items": 998,
+   "on_sale": 998
   },
   {
    "name": "Under Armour",
@@ -389,8 +389,8 @@
   {
    "name": "Allbirds",
    "status": "ok",
-   "items": 290,
-   "on_sale": 177
+   "items": 289,
+   "on_sale": 176
   },
   {
    "name": "Vessi",
@@ -401,7 +401,7 @@
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 634,
+   "items": 637,
    "on_sale": 220
   },
   {
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 383,
-   "on_sale": 383
+   "items": 385,
+   "on_sale": 385
   },
   {
    "name": "Teva",
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16342,
-  "not_shoes": 9780,
-  "discounted": 5089,
-  "in_price_range": 4260,
-  "has_style_code": 4260,
+  "total": 16338,
+  "not_shoes": 9772,
+  "discounted": 5094,
+  "in_price_range": 4267,
+  "has_style_code": 4267,
   "priced": 0,
-  "waiting_for_budget": 4260,
+  "waiting_for_budget": 4267,
   "no_stockx_match": 0,
   "too_few_sales": 0,
   "not_profitable": 0,
