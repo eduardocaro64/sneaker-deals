@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-18T09:19:55+0000",
- "scanned": 16329,
+ "updated": "2026-12-18T17:34:54+0000",
+ "scanned": 16350,
  "stores": [
   {
    "name": "Shoe Palace",
    "status": "ok",
-   "items": 997,
-   "on_sale": 995
+   "items": 994,
+   "on_sale": 992
   },
   {
    "name": "Kith",
    "status": "ok",
-   "items": 812,
+   "items": 809,
    "on_sale": 2
   },
   {
@@ -29,8 +29,8 @@
   {
    "name": "Concepts",
    "status": "ok",
-   "items": 42,
-   "on_sale": 32
+   "items": 41,
+   "on_sale": 31
   },
   {
    "name": "Extra Butter",
@@ -120,7 +120,7 @@
    "name": "Rock City Kicks",
    "status": "ok",
    "items": 403,
-   "on_sale": 398
+   "on_sale": 397
   },
   {
    "name": "KicksCrew",
@@ -161,8 +161,8 @@
   {
    "name": "Notre",
    "status": "ok",
-   "items": 212,
-   "on_sale": 161
+   "items": 231,
+   "on_sale": 194
   },
   {
    "name": "Capsule",
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 921,
-   "on_sale": 921
+   "items": 919,
+   "on_sale": 919
   },
   {
    "name": "Dope Kicks",
@@ -329,8 +329,8 @@
   {
    "name": "Altra",
    "status": "ok",
-   "items": 32,
-   "on_sale": 28
+   "items": 31,
+   "on_sale": 27
   },
   {
    "name": "Topo Athletic",
@@ -401,8 +401,8 @@
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 636,
-   "on_sale": 219
+   "items": 649,
+   "on_sale": 227
   },
   {
    "name": "Greats",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 383,
-   "on_sale": 383
+   "items": 382,
+   "on_sale": 382
   },
   {
    "name": "Teva",
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16329,
-  "not_shoes": 9751,
-  "discounted": 5101,
-  "in_price_range": 4271,
-  "has_style_code": 4271,
+  "total": 16350,
+  "not_shoes": 9782,
+  "discounted": 5086,
+  "in_price_range": 4257,
+  "has_style_code": 4257,
   "priced": 0,
-  "waiting_for_budget": 4071,
+  "waiting_for_budget": 4057,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
