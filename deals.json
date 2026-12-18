@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T17:34:54+0000",
- "scanned": 16350,
+ "updated": "2026-12-18T21:46:09+0000",
+ "scanned": 16366,
  "stores": [
   {
    "name": "Shoe Palace",
@@ -11,8 +11,8 @@
   {
    "name": "Kith",
    "status": "ok",
-   "items": 809,
-   "on_sale": 2
+   "items": 825,
+   "on_sale": 1
   },
   {
    "name": "Undefeated",
@@ -30,7 +30,7 @@
    "name": "Concepts",
    "status": "ok",
    "items": 41,
-   "on_sale": 31
+   "on_sale": 40
   },
   {
    "name": "Extra Butter",
@@ -47,8 +47,8 @@
   {
    "name": "Social Status",
    "status": "ok",
-   "items": 473,
-   "on_sale": 463
+   "items": 471,
+   "on_sale": 461
   },
   {
    "name": "Atmos USA",
@@ -71,8 +71,8 @@
   {
    "name": "Packer Shoes",
    "status": "ok",
-   "items": 508,
-   "on_sale": 502
+   "items": 507,
+   "on_sale": 501
   },
   {
    "name": "Sneakersnstuff",
@@ -119,8 +119,8 @@
   {
    "name": "Rock City Kicks",
    "status": "ok",
-   "items": 403,
-   "on_sale": 397
+   "items": 399,
+   "on_sale": 393
   },
   {
    "name": "KicksCrew",
@@ -161,8 +161,8 @@
   {
    "name": "Notre",
    "status": "ok",
-   "items": 231,
-   "on_sale": 194
+   "items": 219,
+   "on_sale": 182
   },
   {
    "name": "Capsule",
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 919,
-   "on_sale": 919
+   "items": 917,
+   "on_sale": 917
   },
   {
    "name": "Dope Kicks",
@@ -329,8 +329,8 @@
   {
    "name": "Altra",
    "status": "ok",
-   "items": 31,
-   "on_sale": 27
+   "items": 32,
+   "on_sale": 28
   },
   {
    "name": "Topo Athletic",
@@ -389,19 +389,19 @@
   {
    "name": "Allbirds",
    "status": "ok",
-   "items": 288,
-   "on_sale": 175
+   "items": 332,
+   "on_sale": 173
   },
   {
    "name": "Vessi",
    "status": "ok",
-   "items": 165,
+   "items": 166,
    "on_sale": 0
   },
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 649,
+   "items": 648,
    "on_sale": 227
   },
   {
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 382,
-   "on_sale": 382
+   "items": 358,
+   "on_sale": 358
   },
   {
    "name": "Teva",
@@ -622,20 +622,18 @@
   }
  ],
  "funnel": {
-  "total": 16350,
-  "not_shoes": 9782,
-  "discounted": 5086,
-  "in_price_range": 4257,
-  "has_style_code": 4257,
+  "total": 16366,
+  "not_shoes": 9830,
+  "discounted": 5063,
+  "in_price_range": 4235,
+  "has_style_code": 4235,
   "priced": 0,
-  "waiting_for_budget": 4057,
-  "no_stockx_match": 200,
+  "waiting_for_budget": 4235,
+  "no_stockx_match": 0,
   "too_few_sales": 0,
   "not_profitable": 0,
   "profitable": 0
  },
- "lookup_errors": {
-  "HTTP 401: {\n  \"error\": {\n    \"type\": \"user-or-token-not-found\",\n    \"message\": \"User was not found or authentication token is not valid\"\n  }\n}": 200
- },
+ "lookup_errors": {},
  "deals": []
 }
