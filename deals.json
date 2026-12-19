@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T21:46:09+0000",
- "scanned": 16366,
+ "updated": "2026-12-19T04:40:03+0000",
+ "scanned": 16356,
  "stores": [
   {
    "name": "Shoe Palace",
@@ -11,7 +11,7 @@
   {
    "name": "Kith",
    "status": "ok",
-   "items": 825,
+   "items": 834,
    "on_sale": 1
   },
   {
@@ -29,8 +29,8 @@
   {
    "name": "Concepts",
    "status": "ok",
-   "items": 41,
-   "on_sale": 40
+   "items": 40,
+   "on_sale": 39
   },
   {
    "name": "Extra Butter",
@@ -371,8 +371,8 @@
   {
    "name": "Reebok",
    "status": "ok",
-   "items": 999,
-   "on_sale": 999
+   "items": 998,
+   "on_sale": 998
   },
   {
    "name": "Under Armour",
@@ -389,20 +389,20 @@
   {
    "name": "Allbirds",
    "status": "ok",
-   "items": 332,
-   "on_sale": 173
+   "items": 333,
+   "on_sale": 174
   },
   {
    "name": "Vessi",
    "status": "ok",
-   "items": 166,
+   "items": 165,
    "on_sale": 0
   },
   {
    "name": "Rothys",
    "status": "ok",
    "items": 648,
-   "on_sale": 227
+   "on_sale": 228
   },
   {
    "name": "Greats",
@@ -413,8 +413,8 @@
   {
    "name": "Koio",
    "status": "ok",
-   "items": 107,
-   "on_sale": 90
+   "items": 106,
+   "on_sale": 89
   },
   {
    "name": "Oofos",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 358,
-   "on_sale": 358
+   "items": 342,
+   "on_sale": 342
   },
   {
    "name": "Teva",
@@ -622,18 +622,21 @@
   }
  ],
  "funnel": {
-  "total": 16366,
-  "not_shoes": 9830,
-  "discounted": 5063,
-  "in_price_range": 4235,
-  "has_style_code": 4235,
+  "total": 16356,
+  "not_shoes": 9817,
+  "discounted": 5066,
+  "in_price_range": 4239,
+  "has_style_code": 4239,
   "priced": 0,
-  "waiting_for_budget": 4235,
-  "no_stockx_match": 0,
+  "waiting_for_budget": 4039,
+  "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
   "profitable": 0
  },
- "lookup_errors": {},
+ "lookup_errors": {
+  "HTTP 401: {\n  \"error\": {\n    \"type\": \"user-or-token-not-found\",\n    \"message\": \"User was not found or authentication token is not valid\"\n  }\n}": 199,
+  "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n": 1
+ },
  "deals": []
 }
