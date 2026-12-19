@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-19T16:49:15+0000",
- "scanned": 16360,
+ "updated": "2026-12-19T21:03:29+0000",
+ "scanned": 16352,
  "stores": [
   {
    "name": "Shoe Palace",
    "status": "ok",
-   "items": 997,
-   "on_sale": 995
+   "items": 994,
+   "on_sale": 992
   },
   {
    "name": "Kith",
    "status": "ok",
-   "items": 830,
+   "items": 832,
    "on_sale": 1
   },
   {
@@ -47,8 +47,8 @@
   {
    "name": "Social Status",
    "status": "ok",
-   "items": 471,
-   "on_sale": 461
+   "items": 470,
+   "on_sale": 460
   },
   {
    "name": "Atmos USA",
@@ -101,8 +101,8 @@
   {
    "name": "Burn Rubber",
    "status": "ok",
-   "items": 89,
-   "on_sale": 88
+   "items": 88,
+   "on_sale": 87
   },
   {
    "name": "Trophy Room",
@@ -119,8 +119,8 @@
   {
    "name": "Rock City Kicks",
    "status": "ok",
-   "items": 398,
-   "on_sale": 392
+   "items": 396,
+   "on_sale": 390
   },
   {
    "name": "KicksCrew",
@@ -155,14 +155,14 @@
   {
    "name": "Wish Atlanta",
    "status": "ok",
-   "items": 24,
-   "on_sale": 24
+   "items": 22,
+   "on_sale": 22
   },
   {
    "name": "Notre",
    "status": "ok",
-   "items": 219,
-   "on_sale": 182
+   "items": 218,
+   "on_sale": 181
   },
   {
    "name": "Capsule",
@@ -222,7 +222,7 @@
    "name": "Stadium Goods",
    "status": "ok",
    "items": 376,
-   "on_sale": 313
+   "on_sale": 314
   },
   {
    "name": "Flight Club",
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 928,
-   "on_sale": 928
+   "items": 930,
+   "on_sale": 930
   },
   {
    "name": "Dope Kicks",
@@ -371,8 +371,8 @@
   {
    "name": "Reebok",
    "status": "ok",
-   "items": 998,
-   "on_sale": 998
+   "items": 999,
+   "on_sale": 999
   },
   {
    "name": "Under Armour",
@@ -389,7 +389,7 @@
   {
    "name": "Allbirds",
    "status": "ok",
-   "items": 333,
+   "items": 332,
    "on_sale": 174
   },
   {
@@ -401,7 +401,7 @@
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 647,
+   "items": 645,
    "on_sale": 227
   },
   {
@@ -622,20 +622,18 @@
   }
  ],
  "funnel": {
-  "total": 16360,
-  "not_shoes": 9801,
-  "discounted": 5078,
-  "in_price_range": 4248,
-  "has_style_code": 4248,
+  "total": 16352,
+  "not_shoes": 9798,
+  "discounted": 5068,
+  "in_price_range": 4237,
+  "has_style_code": 4237,
   "priced": 0,
-  "waiting_for_budget": 4048,
-  "no_stockx_match": 200,
+  "waiting_for_budget": 4237,
+  "no_stockx_match": 0,
   "too_few_sales": 0,
   "not_profitable": 0,
   "profitable": 0
  },
- "lookup_errors": {
-  "HTTP 401: {\n  \"error\": {\n    \"type\": \"user-or-token-not-found\",\n    \"message\": \"User was not found or authentication token is not valid\"\n  }\n}": 200
- },
+ "lookup_errors": {},
  "deals": []
 }
