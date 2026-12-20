@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T04:28:59+0000",
- "scanned": 16332,
+ "updated": "2026-12-20T11:52:57+0000",
+ "scanned": 16344,
  "stores": [
   {
    "name": "Shoe Palace",
@@ -42,7 +42,7 @@
    "name": "Sneaker Politics",
    "status": "ok",
    "items": 1000,
-   "on_sale": 999
+   "on_sale": 1000
   },
   {
    "name": "Social Status",
@@ -95,7 +95,7 @@
   {
    "name": "Oneness Boutique",
    "status": "ok",
-   "items": 1000,
+   "items": 999,
    "on_sale": 5
   },
   {
@@ -222,7 +222,7 @@
    "name": "Stadium Goods",
    "status": "ok",
    "items": 375,
-   "on_sale": 313
+   "on_sale": 314
   },
   {
    "name": "Flight Club",
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 933,
-   "on_sale": 933
+   "items": 930,
+   "on_sale": 930
   },
   {
    "name": "Dope Kicks",
@@ -389,7 +389,7 @@
   {
    "name": "Allbirds",
    "status": "ok",
-   "items": 329,
+   "items": 328,
    "on_sale": 174
   },
   {
@@ -401,7 +401,7 @@
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 643,
+   "items": 650,
    "on_sale": 227
   },
   {
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 339,
-   "on_sale": 339
+   "items": 349,
+   "on_sale": 349
   },
   {
    "name": "Teva",
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16332,
-  "not_shoes": 9795,
-  "discounted": 5064,
-  "in_price_range": 4234,
-  "has_style_code": 4234,
+  "total": 16344,
+  "not_shoes": 9817,
+  "discounted": 5056,
+  "in_price_range": 4225,
+  "has_style_code": 4225,
   "priced": 0,
-  "waiting_for_budget": 4034,
+  "waiting_for_budget": 4025,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
