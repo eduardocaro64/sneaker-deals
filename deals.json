@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-19T21:03:29+0000",
- "scanned": 16352,
+ "updated": "2026-12-20T04:28:59+0000",
+ "scanned": 16332,
  "stores": [
   {
    "name": "Shoe Palace",
    "status": "ok",
-   "items": 994,
-   "on_sale": 992
+   "items": 996,
+   "on_sale": 994
   },
   {
    "name": "Kith",
    "status": "ok",
-   "items": 832,
+   "items": 826,
    "on_sale": 1
   },
   {
@@ -23,8 +23,8 @@
   {
    "name": "Bodega",
    "status": "ok",
-   "items": 87,
-   "on_sale": 87
+   "items": 86,
+   "on_sale": 86
   },
   {
    "name": "Concepts",
@@ -71,8 +71,8 @@
   {
    "name": "Packer Shoes",
    "status": "ok",
-   "items": 507,
-   "on_sale": 501
+   "items": 506,
+   "on_sale": 500
   },
   {
    "name": "Sneakersnstuff",
@@ -89,8 +89,8 @@
   {
    "name": "Lapstone and Hammer",
    "status": "ok",
-   "items": 252,
-   "on_sale": 247
+   "items": 251,
+   "on_sale": 246
   },
   {
    "name": "Oneness Boutique",
@@ -119,8 +119,8 @@
   {
    "name": "Rock City Kicks",
    "status": "ok",
-   "items": 396,
-   "on_sale": 390
+   "items": 395,
+   "on_sale": 389
   },
   {
    "name": "KicksCrew",
@@ -161,8 +161,8 @@
   {
    "name": "Notre",
    "status": "ok",
-   "items": 218,
-   "on_sale": 181
+   "items": 214,
+   "on_sale": 177
   },
   {
    "name": "Capsule",
@@ -221,8 +221,8 @@
   {
    "name": "Stadium Goods",
    "status": "ok",
-   "items": 376,
-   "on_sale": 314
+   "items": 375,
+   "on_sale": 313
   },
   {
    "name": "Flight Club",
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 930,
-   "on_sale": 930
+   "items": 933,
+   "on_sale": 933
   },
   {
    "name": "Dope Kicks",
@@ -329,8 +329,8 @@
   {
    "name": "Altra",
    "status": "ok",
-   "items": 32,
-   "on_sale": 28
+   "items": 31,
+   "on_sale": 27
   },
   {
    "name": "Topo Athletic",
@@ -389,7 +389,7 @@
   {
    "name": "Allbirds",
    "status": "ok",
-   "items": 332,
+   "items": 329,
    "on_sale": 174
   },
   {
@@ -401,7 +401,7 @@
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 645,
+   "items": 643,
    "on_sale": 227
   },
   {
@@ -413,8 +413,8 @@
   {
    "name": "Koio",
    "status": "ok",
-   "items": 105,
-   "on_sale": 88
+   "items": 103,
+   "on_sale": 86
   },
   {
    "name": "Oofos",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 341,
-   "on_sale": 341
+   "items": 339,
+   "on_sale": 339
   },
   {
    "name": "Teva",
@@ -622,18 +622,20 @@
   }
  ],
  "funnel": {
-  "total": 16352,
-  "not_shoes": 9798,
-  "discounted": 5068,
-  "in_price_range": 4237,
-  "has_style_code": 4237,
+  "total": 16332,
+  "not_shoes": 9795,
+  "discounted": 5064,
+  "in_price_range": 4234,
+  "has_style_code": 4234,
   "priced": 0,
-  "waiting_for_budget": 4237,
-  "no_stockx_match": 0,
+  "waiting_for_budget": 4034,
+  "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
   "profitable": 0
  },
- "lookup_errors": {},
+ "lookup_errors": {
+  "HTTP 401: {\n  \"error\": {\n    \"type\": \"user-or-token-not-found\",\n    \"message\": \"User was not found or authentication token is not valid\"\n  }\n}": 200
+ },
  "deals": []
 }
