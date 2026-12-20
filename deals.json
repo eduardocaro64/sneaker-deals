@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-20T17:05:32+0000",
- "scanned": 16301,
+ "updated": "2026-12-20T21:20:23+0000",
+ "scanned": 16273,
  "stores": [
   {
    "name": "Shoe Palace",
    "status": "ok",
-   "items": 994,
-   "on_sale": 992
+   "items": 997,
+   "on_sale": 995
   },
   {
    "name": "Kith",
    "status": "ok",
-   "items": 792,
+   "items": 788,
    "on_sale": 0
   },
   {
    "name": "Undefeated",
    "status": "ok",
-   "items": 398,
-   "on_sale": 395
+   "items": 397,
+   "on_sale": 394
   },
   {
    "name": "Bodega",
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 929,
-   "on_sale": 929
+   "items": 926,
+   "on_sale": 926
   },
   {
    "name": "Dope Kicks",
@@ -389,19 +389,19 @@
   {
    "name": "Allbirds",
    "status": "ok",
-   "items": 327,
-   "on_sale": 174
+   "items": 321,
+   "on_sale": 169
   },
   {
    "name": "Vessi",
    "status": "ok",
-   "items": 165,
+   "items": 163,
    "on_sale": 0
   },
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 650,
+   "items": 649,
    "on_sale": 227
   },
   {
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 346,
-   "on_sale": 346
+   "items": 332,
+   "on_sale": 332
   },
   {
    "name": "Teva",
@@ -622,20 +622,18 @@
   }
  ],
  "funnel": {
-  "total": 16301,
-  "not_shoes": 9770,
-  "discounted": 5054,
-  "in_price_range": 4227,
-  "has_style_code": 4227,
+  "total": 16273,
+  "not_shoes": 9761,
+  "discounted": 5034,
+  "in_price_range": 4211,
+  "has_style_code": 4211,
   "priced": 0,
-  "waiting_for_budget": 4027,
-  "no_stockx_match": 200,
+  "waiting_for_budget": 4211,
+  "no_stockx_match": 0,
   "too_few_sales": 0,
   "not_profitable": 0,
   "profitable": 0
  },
- "lookup_errors": {
-  "HTTP 401: {\n  \"error\": {\n    \"type\": \"user-or-token-not-found\",\n    \"message\": \"User was not found or authentication token is not valid\"\n  }\n}": 200
- },
+ "lookup_errors": {},
  "deals": []
 }
