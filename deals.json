@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-20T11:52:57+0000",
- "scanned": 16344,
+ "updated": "2026-12-20T17:05:32+0000",
+ "scanned": 16301,
  "stores": [
   {
    "name": "Shoe Palace",
    "status": "ok",
-   "items": 996,
-   "on_sale": 994
+   "items": 994,
+   "on_sale": 992
   },
   {
    "name": "Kith",
    "status": "ok",
-   "items": 826,
-   "on_sale": 1
+   "items": 792,
+   "on_sale": 0
   },
   {
    "name": "Undefeated",
@@ -95,7 +95,7 @@
   {
    "name": "Oneness Boutique",
    "status": "ok",
-   "items": 999,
+   "items": 1000,
    "on_sale": 5
   },
   {
@@ -119,8 +119,8 @@
   {
    "name": "Rock City Kicks",
    "status": "ok",
-   "items": 395,
-   "on_sale": 389
+   "items": 394,
+   "on_sale": 388
   },
   {
    "name": "KicksCrew",
@@ -155,8 +155,8 @@
   {
    "name": "Wish Atlanta",
    "status": "ok",
-   "items": 22,
-   "on_sale": 22
+   "items": 20,
+   "on_sale": 20
   },
   {
    "name": "Notre",
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 930,
-   "on_sale": 930
+   "items": 929,
+   "on_sale": 929
   },
   {
    "name": "Dope Kicks",
@@ -389,7 +389,7 @@
   {
    "name": "Allbirds",
    "status": "ok",
-   "items": 328,
+   "items": 327,
    "on_sale": 174
   },
   {
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 349,
-   "on_sale": 349
+   "items": 346,
+   "on_sale": 346
   },
   {
    "name": "Teva",
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16344,
-  "not_shoes": 9817,
-  "discounted": 5056,
-  "in_price_range": 4225,
-  "has_style_code": 4225,
+  "total": 16301,
+  "not_shoes": 9770,
+  "discounted": 5054,
+  "in_price_range": 4227,
+  "has_style_code": 4227,
   "priced": 0,
-  "waiting_for_budget": 4025,
+  "waiting_for_budget": 4027,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
