@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T21:20:23+0000",
- "scanned": 16273,
+ "updated": "2026-12-21T04:54:48+0000",
+ "scanned": 16257,
  "stores": [
   {
    "name": "Shoe Palace",
@@ -11,7 +11,7 @@
   {
    "name": "Kith",
    "status": "ok",
-   "items": 788,
+   "items": 781,
    "on_sale": 0
   },
   {
@@ -89,8 +89,8 @@
   {
    "name": "Lapstone and Hammer",
    "status": "ok",
-   "items": 251,
-   "on_sale": 246
+   "items": 250,
+   "on_sale": 245
   },
   {
    "name": "Oneness Boutique",
@@ -119,8 +119,8 @@
   {
    "name": "Rock City Kicks",
    "status": "ok",
-   "items": 394,
-   "on_sale": 388
+   "items": 393,
+   "on_sale": 387
   },
   {
    "name": "KicksCrew",
@@ -173,7 +173,7 @@
   {
    "name": "Sneaker Junkies",
    "status": "ok",
-   "items": 779,
+   "items": 778,
    "on_sale": 149
   },
   {
@@ -371,8 +371,8 @@
   {
    "name": "Reebok",
    "status": "ok",
-   "items": 999,
-   "on_sale": 999
+   "items": 998,
+   "on_sale": 998
   },
   {
    "name": "Under Armour",
@@ -395,13 +395,13 @@
   {
    "name": "Vessi",
    "status": "ok",
-   "items": 163,
+   "items": 161,
    "on_sale": 0
   },
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 649,
+   "items": 648,
    "on_sale": 227
   },
   {
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 332,
-   "on_sale": 332
+   "items": 330,
+   "on_sale": 330
   },
   {
    "name": "Teva",
@@ -622,18 +622,20 @@
   }
  ],
  "funnel": {
-  "total": 16273,
-  "not_shoes": 9761,
-  "discounted": 5034,
-  "in_price_range": 4211,
-  "has_style_code": 4211,
+  "total": 16257,
+  "not_shoes": 9760,
+  "discounted": 5029,
+  "in_price_range": 4209,
+  "has_style_code": 4209,
   "priced": 0,
-  "waiting_for_budget": 4211,
-  "no_stockx_match": 0,
+  "waiting_for_budget": 4009,
+  "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
   "profitable": 0
  },
- "lookup_errors": {},
+ "lookup_errors": {
+  "HTTP 401: {\n  \"error\": {\n    \"type\": \"user-or-token-not-found\",\n    \"message\": \"User was not found or authentication token is not valid\"\n  }\n}": 200
+ },
  "deals": []
 }
