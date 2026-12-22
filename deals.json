@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-22T06:11:47+0000",
- "scanned": 16198,
+ "updated": "2026-12-22T16:35:24+0000",
+ "scanned": 16102,
  "stores": [
   {
    "name": "Shoe Palace",
    "status": "ok",
-   "items": 994,
-   "on_sale": 992
+   "items": 993,
+   "on_sale": 991
   },
   {
    "name": "Kith",
    "status": "ok",
    "items": 788,
-   "on_sale": 0
+   "on_sale": 1
   },
   {
    "name": "Undefeated",
@@ -149,7 +149,7 @@
   {
    "name": "Culture Kings US",
    "status": "ok",
-   "items": 999,
+   "items": 865,
    "on_sale": 0
   },
   {
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 905,
-   "on_sale": 904
+   "items": 906,
+   "on_sale": 905
   },
   {
    "name": "Dope Kicks",
@@ -329,8 +329,8 @@
   {
    "name": "Altra",
    "status": "ok",
-   "items": 30,
-   "on_sale": 26
+   "items": 31,
+   "on_sale": 27
   },
   {
    "name": "Topo Athletic",
@@ -389,19 +389,19 @@
   {
    "name": "Allbirds",
    "status": "ok",
-   "items": 326,
-   "on_sale": 171
+   "items": 325,
+   "on_sale": 170
   },
   {
    "name": "Vessi",
    "status": "ok",
-   "items": 161,
+   "items": 162,
    "on_sale": 0
   },
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 639,
+   "items": 638,
    "on_sale": 223
   },
   {
@@ -419,8 +419,8 @@
   {
    "name": "Oofos",
    "status": "ok",
-   "items": 10,
-   "on_sale": 10
+   "items": 50,
+   "on_sale": 50
   },
   {
    "name": "Crocs",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 326,
-   "on_sale": 326
+   "items": 324,
+   "on_sale": 324
   },
   {
    "name": "Teva",
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16198,
-  "not_shoes": 9470,
-  "discounted": 5212,
-  "in_price_range": 4377,
-  "has_style_code": 4377,
+  "total": 16102,
+  "not_shoes": 9452,
+  "discounted": 5254,
+  "in_price_range": 4400,
+  "has_style_code": 4400,
   "priced": 0,
-  "waiting_for_budget": 4177,
+  "waiting_for_budget": 4200,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
