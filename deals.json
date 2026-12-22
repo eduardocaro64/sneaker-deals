@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T22:27:27+0000",
- "scanned": 16235,
+ "updated": "2026-12-22T06:11:47+0000",
+ "scanned": 16198,
  "stores": [
   {
    "name": "Shoe Palace",
@@ -11,14 +11,14 @@
   {
    "name": "Kith",
    "status": "ok",
-   "items": 802,
+   "items": 788,
    "on_sale": 0
   },
   {
    "name": "Undefeated",
    "status": "ok",
-   "items": 397,
-   "on_sale": 394
+   "items": 395,
+   "on_sale": 392
   },
   {
    "name": "Bodega",
@@ -95,7 +95,7 @@
   {
    "name": "Oneness Boutique",
    "status": "ok",
-   "items": 999,
+   "items": 1000,
    "on_sale": 5
   },
   {
@@ -119,8 +119,8 @@
   {
    "name": "Rock City Kicks",
    "status": "ok",
-   "items": 390,
-   "on_sale": 384
+   "items": 388,
+   "on_sale": 382
   },
   {
    "name": "KicksCrew",
@@ -161,8 +161,8 @@
   {
    "name": "Notre",
    "status": "ok",
-   "items": 212,
-   "on_sale": 175
+   "items": 209,
+   "on_sale": 173
   },
   {
    "name": "Capsule",
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 911,
-   "on_sale": 910
+   "items": 905,
+   "on_sale": 904
   },
   {
    "name": "Dope Kicks",
@@ -329,8 +329,8 @@
   {
    "name": "Altra",
    "status": "ok",
-   "items": 31,
-   "on_sale": 27
+   "items": 30,
+   "on_sale": 26
   },
   {
    "name": "Topo Athletic",
@@ -371,8 +371,8 @@
   {
    "name": "Reebok",
    "status": "ok",
-   "items": 998,
-   "on_sale": 998
+   "items": 999,
+   "on_sale": 999
   },
   {
    "name": "Under Armour",
@@ -395,14 +395,14 @@
   {
    "name": "Vessi",
    "status": "ok",
-   "items": 164,
+   "items": 161,
    "on_sale": 0
   },
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 644,
-   "on_sale": 226
+   "items": 639,
+   "on_sale": 223
   },
   {
    "name": "Greats",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 329,
-   "on_sale": 329
+   "items": 326,
+   "on_sale": 326
   },
   {
    "name": "Teva",
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16235,
-  "not_shoes": 9503,
-  "discounted": 5217,
-  "in_price_range": 4383,
-  "has_style_code": 4383,
+  "total": 16198,
+  "not_shoes": 9470,
+  "discounted": 5212,
+  "in_price_range": 4377,
+  "has_style_code": 4377,
   "priced": 0,
-  "waiting_for_budget": 4183,
+  "waiting_for_budget": 4177,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
