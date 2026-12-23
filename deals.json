@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-23T05:33:57+0000",
- "scanned": 16083,
+ "updated": "2026-12-23T13:28:25+0000",
+ "scanned": 16128,
  "stores": [
   {
    "name": "Shoe Palace",
    "status": "ok",
-   "items": 998,
-   "on_sale": 996
+   "items": 997,
+   "on_sale": 995
   },
   {
    "name": "Kith",
    "status": "ok",
-   "items": 782,
+   "items": 791,
    "on_sale": 0
   },
   {
@@ -29,7 +29,7 @@
   {
    "name": "Concepts",
    "status": "ok",
-   "items": 40,
+   "items": 39,
    "on_sale": 39
   },
   {
@@ -149,7 +149,7 @@
   {
    "name": "Culture Kings US",
    "status": "ok",
-   "items": 866,
+   "items": 908,
    "on_sale": 0
   },
   {
@@ -222,7 +222,7 @@
    "name": "Stadium Goods",
    "status": "ok",
    "items": 374,
-   "on_sale": 314
+   "on_sale": 313
   },
   {
    "name": "Flight Club",
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 905,
-   "on_sale": 903
+   "items": 904,
+   "on_sale": 902
   },
   {
    "name": "Dope Kicks",
@@ -413,8 +413,8 @@
   {
    "name": "Koio",
    "status": "ok",
-   "items": 103,
-   "on_sale": 86
+   "items": 104,
+   "on_sale": 87
   },
   {
    "name": "Oofos",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 327,
-   "on_sale": 327
+   "items": 323,
+   "on_sale": 323
   },
   {
    "name": "Teva",
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16083,
-  "not_shoes": 9427,
-  "discounted": 5258,
-  "in_price_range": 4402,
-  "has_style_code": 4402,
+  "total": 16128,
+  "not_shoes": 9479,
+  "discounted": 5243,
+  "in_price_range": 4388,
+  "has_style_code": 4388,
   "priced": 0,
-  "waiting_for_budget": 4202,
+  "waiting_for_budget": 4188,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
