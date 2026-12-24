@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T01:16:13+0000",
- "scanned": 16211,
+ "updated": "2026-12-24T10:01:00+0000",
+ "scanned": 16749,
  "stores": [
   {
    "name": "Shoe Palace",
@@ -11,8 +11,8 @@
   {
    "name": "Kith",
    "status": "ok",
-   "items": 851,
-   "on_sale": 472
+   "items": 842,
+   "on_sale": 464
   },
   {
    "name": "Undefeated",
@@ -76,9 +76,9 @@
   },
   {
    "name": "Sneakersnstuff",
-   "status": "unreadable",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 558,
+   "on_sale": 558
   },
   {
    "name": "BAIT",
@@ -119,8 +119,8 @@
   {
    "name": "Rock City Kicks",
    "status": "ok",
-   "items": 386,
-   "on_sale": 380
+   "items": 390,
+   "on_sale": 384
   },
   {
    "name": "KicksCrew",
@@ -149,7 +149,7 @@
   {
    "name": "Culture Kings US",
    "status": "ok",
-   "items": 916,
+   "items": 909,
    "on_sale": 0
   },
   {
@@ -161,7 +161,7 @@
   {
    "name": "Notre",
    "status": "ok",
-   "items": 211,
+   "items": 210,
    "on_sale": 176
   },
   {
@@ -173,7 +173,7 @@
   {
    "name": "Sneaker Junkies",
    "status": "ok",
-   "items": 777,
+   "items": 776,
    "on_sale": 148
   },
   {
@@ -395,14 +395,14 @@
   {
    "name": "Vessi",
    "status": "ok",
-   "items": 164,
+   "items": 165,
    "on_sale": 0
   },
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 630,
-   "on_sale": 219
+   "items": 628,
+   "on_sale": 208
   },
   {
    "name": "Greats",
@@ -419,8 +419,8 @@
   {
    "name": "Oofos",
    "status": "ok",
-   "items": 37,
-   "on_sale": 37
+   "items": 36,
+   "on_sale": 36
   },
   {
    "name": "Crocs",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 335,
-   "on_sale": 335
+   "items": 331,
+   "on_sale": 331
   },
   {
    "name": "Teva",
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16211,
-  "not_shoes": 9188,
-  "discounted": 5672,
-  "in_price_range": 4769,
-  "has_style_code": 4769,
+  "total": 16749,
+  "not_shoes": 9394,
+  "discounted": 6013,
+  "in_price_range": 5073,
+  "has_style_code": 5073,
   "priced": 0,
-  "waiting_for_budget": 4569,
+  "waiting_for_budget": 4873,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
