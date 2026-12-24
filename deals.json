@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-24T10:01:00+0000",
- "scanned": 16749,
+ "updated": "2026-12-24T18:33:00+0000",
+ "scanned": 16792,
  "stores": [
   {
    "name": "Shoe Palace",
    "status": "ok",
-   "items": 996,
-   "on_sale": 993
+   "items": 993,
+   "on_sale": 990
   },
   {
    "name": "Kith",
    "status": "ok",
-   "items": 842,
-   "on_sale": 464
+   "items": 838,
+   "on_sale": 456
   },
   {
    "name": "Undefeated",
@@ -41,8 +41,8 @@
   {
    "name": "Sneaker Politics",
    "status": "ok",
-   "items": 1000,
-   "on_sale": 1000
+   "items": 999,
+   "on_sale": 999
   },
   {
    "name": "Social Status",
@@ -77,8 +77,8 @@
   {
    "name": "Sneakersnstuff",
    "status": "ok",
-   "items": 558,
-   "on_sale": 558
+   "items": 554,
+   "on_sale": 554
   },
   {
    "name": "BAIT",
@@ -101,8 +101,8 @@
   {
    "name": "Burn Rubber",
    "status": "ok",
-   "items": 88,
-   "on_sale": 87
+   "items": 87,
+   "on_sale": 86
   },
   {
    "name": "Trophy Room",
@@ -119,8 +119,8 @@
   {
    "name": "Rock City Kicks",
    "status": "ok",
-   "items": 390,
-   "on_sale": 384
+   "items": 388,
+   "on_sale": 382
   },
   {
    "name": "KicksCrew",
@@ -149,7 +149,7 @@
   {
    "name": "Culture Kings US",
    "status": "ok",
-   "items": 909,
+   "items": 963,
    "on_sale": 0
   },
   {
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 910,
-   "on_sale": 910
+   "items": 911,
+   "on_sale": 911
   },
   {
    "name": "Dope Kicks",
@@ -390,19 +390,19 @@
    "name": "Allbirds",
    "status": "ok",
    "items": 328,
-   "on_sale": 172
+   "on_sale": 173
   },
   {
    "name": "Vessi",
    "status": "ok",
-   "items": 165,
+   "items": 166,
    "on_sale": 0
   },
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 628,
-   "on_sale": 208
+   "items": 631,
+   "on_sale": 346
   },
   {
    "name": "Greats",
@@ -419,8 +419,8 @@
   {
    "name": "Oofos",
    "status": "ok",
-   "items": 36,
-   "on_sale": 36
+   "items": 37,
+   "on_sale": 37
   },
   {
    "name": "Crocs",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 331,
-   "on_sale": 331
+   "items": 329,
+   "on_sale": 329
   },
   {
    "name": "Teva",
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16749,
-  "not_shoes": 9394,
-  "discounted": 6013,
-  "in_price_range": 5073,
-  "has_style_code": 5073,
+  "total": 16792,
+  "not_shoes": 9464,
+  "discounted": 5969,
+  "in_price_range": 5039,
+  "has_style_code": 5039,
   "priced": 0,
-  "waiting_for_budget": 4873,
+  "waiting_for_budget": 4839,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
