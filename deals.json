@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:00:33+0000",
+ "updated": "2026-12-26T09:37:58+0000",
  "scanned": 16717,
  "stores": [
   {
@@ -12,7 +12,7 @@
    "name": "Kith",
    "status": "ok",
    "items": 807,
-   "on_sale": 430
+   "on_sale": 428
   },
   {
    "name": "Undefeated",
@@ -173,7 +173,7 @@
   {
    "name": "Sneaker Junkies",
    "status": "ok",
-   "items": 774,
+   "items": 773,
    "on_sale": 147
   },
   {
@@ -222,7 +222,7 @@
    "name": "Stadium Goods",
    "status": "ok",
    "items": 375,
-   "on_sale": 315
+   "on_sale": 314
   },
   {
    "name": "Flight Club",
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 912,
-   "on_sale": 912
+   "items": 915,
+   "on_sale": 915
   },
   {
    "name": "Dope Kicks",
@@ -419,8 +419,8 @@
   {
    "name": "Oofos",
    "status": "ok",
-   "items": 35,
-   "on_sale": 35
+   "items": 34,
+   "on_sale": 34
   },
   {
    "name": "Crocs",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 319,
-   "on_sale": 319
+   "items": 318,
+   "on_sale": 318
   },
   {
    "name": "Teva",
@@ -623,12 +623,12 @@
  ],
  "funnel": {
   "total": 16717,
-  "not_shoes": 9446,
-  "discounted": 5913,
-  "in_price_range": 4986,
-  "has_style_code": 4986,
+  "not_shoes": 9457,
+  "discounted": 5906,
+  "in_price_range": 4985,
+  "has_style_code": 4985,
   "priced": 0,
-  "waiting_for_budget": 4786,
+  "waiting_for_budget": 4785,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
