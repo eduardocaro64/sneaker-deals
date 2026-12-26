@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-25T18:34:21+0000",
- "scanned": 16734,
+ "updated": "2026-12-26T01:00:33+0000",
+ "scanned": 16717,
  "stores": [
   {
    "name": "Shoe Palace",
    "status": "ok",
-   "items": 991,
-   "on_sale": 988
+   "items": 992,
+   "on_sale": 989
   },
   {
    "name": "Kith",
    "status": "ok",
-   "items": 813,
-   "on_sale": 434
+   "items": 807,
+   "on_sale": 430
   },
   {
    "name": "Undefeated",
@@ -71,14 +71,14 @@
   {
    "name": "Packer Shoes",
    "status": "ok",
-   "items": 501,
-   "on_sale": 495
+   "items": 500,
+   "on_sale": 494
   },
   {
    "name": "Sneakersnstuff",
    "status": "ok",
-   "items": 546,
-   "on_sale": 546
+   "items": 543,
+   "on_sale": 543
   },
   {
    "name": "BAIT",
@@ -173,7 +173,7 @@
   {
    "name": "Sneaker Junkies",
    "status": "ok",
-   "items": 775,
+   "items": 774,
    "on_sale": 147
   },
   {
@@ -389,19 +389,19 @@
   {
    "name": "Allbirds",
    "status": "ok",
-   "items": 329,
+   "items": 328,
    "on_sale": 173
   },
   {
    "name": "Vessi",
    "status": "ok",
-   "items": 163,
+   "items": 161,
    "on_sale": 0
   },
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 629,
+   "items": 627,
    "on_sale": 344
   },
   {
@@ -419,8 +419,8 @@
   {
    "name": "Oofos",
    "status": "ok",
-   "items": 36,
-   "on_sale": 36
+   "items": 35,
+   "on_sale": 35
   },
   {
    "name": "Crocs",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 320,
-   "on_sale": 320
+   "items": 319,
+   "on_sale": 319
   },
   {
    "name": "Teva",
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16734,
-  "not_shoes": 9451,
-  "discounted": 5919,
-  "in_price_range": 4988,
-  "has_style_code": 4988,
+  "total": 16717,
+  "not_shoes": 9446,
+  "discounted": 5913,
+  "in_price_range": 4986,
+  "has_style_code": 4986,
   "priced": 0,
-  "waiting_for_budget": 4788,
+  "waiting_for_budget": 4786,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
