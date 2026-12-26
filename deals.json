@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T17:32:47+0000",
- "scanned": 16713,
+ "updated": "2026-12-26T21:35:40+0000",
+ "scanned": 16703,
  "stores": [
   {
    "name": "Shoe Palace",
@@ -11,8 +11,8 @@
   {
    "name": "Kith",
    "status": "ok",
-   "items": 806,
-   "on_sale": 426
+   "items": 802,
+   "on_sale": 423
   },
   {
    "name": "Undefeated",
@@ -119,8 +119,8 @@
   {
    "name": "Rock City Kicks",
    "status": "ok",
-   "items": 387,
-   "on_sale": 381
+   "items": 389,
+   "on_sale": 383
   },
   {
    "name": "KicksCrew",
@@ -161,8 +161,8 @@
   {
    "name": "Notre",
    "status": "ok",
-   "items": 210,
-   "on_sale": 176
+   "items": 208,
+   "on_sale": 174
   },
   {
    "name": "Capsule",
@@ -222,7 +222,7 @@
    "name": "Stadium Goods",
    "status": "ok",
    "items": 375,
-   "on_sale": 313
+   "on_sale": 314
   },
   {
    "name": "Flight Club",
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 917,
-   "on_sale": 917
+   "items": 920,
+   "on_sale": 920
   },
   {
    "name": "Dope Kicks",
@@ -371,8 +371,8 @@
   {
    "name": "Reebok",
    "status": "ok",
-   "items": 999,
-   "on_sale": 999
+   "items": 998,
+   "on_sale": 998
   },
   {
    "name": "Under Armour",
@@ -395,14 +395,14 @@
   {
    "name": "Vessi",
    "status": "ok",
-   "items": 158,
+   "items": 153,
    "on_sale": 0
   },
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 626,
-   "on_sale": 343
+   "items": 625,
+   "on_sale": 342
   },
   {
    "name": "Greats",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 318,
-   "on_sale": 318
+   "items": 316,
+   "on_sale": 316
   },
   {
    "name": "Teva",
@@ -622,20 +622,18 @@
   }
  ],
  "funnel": {
-  "total": 16713,
-  "not_shoes": 9452,
-  "discounted": 5907,
-  "in_price_range": 4984,
-  "has_style_code": 4984,
+  "total": 16703,
+  "not_shoes": 9446,
+  "discounted": 5910,
+  "in_price_range": 4989,
+  "has_style_code": 4989,
   "priced": 0,
-  "waiting_for_budget": 4784,
-  "no_stockx_match": 200,
+  "waiting_for_budget": 4989,
+  "no_stockx_match": 0,
   "too_few_sales": 0,
   "not_profitable": 0,
   "profitable": 0
  },
- "lookup_errors": {
-  "HTTP 401: {\n  \"error\": {\n    \"type\": \"user-or-token-not-found\",\n    \"message\": \"User was not found or authentication token is not valid\"\n  }\n}": 200
- },
+ "lookup_errors": {},
  "deals": []
 }
