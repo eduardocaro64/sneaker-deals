@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T09:37:58+0000",
- "scanned": 16717,
+ "updated": "2026-12-26T17:32:47+0000",
+ "scanned": 16713,
  "stores": [
   {
    "name": "Shoe Palace",
@@ -11,8 +11,8 @@
   {
    "name": "Kith",
    "status": "ok",
-   "items": 807,
-   "on_sale": 428
+   "items": 806,
+   "on_sale": 426
   },
   {
    "name": "Undefeated",
@@ -77,8 +77,8 @@
   {
    "name": "Sneakersnstuff",
    "status": "ok",
-   "items": 543,
-   "on_sale": 543
+   "items": 541,
+   "on_sale": 541
   },
   {
    "name": "BAIT",
@@ -89,8 +89,8 @@
   {
    "name": "Lapstone and Hammer",
    "status": "ok",
-   "items": 251,
-   "on_sale": 246
+   "items": 252,
+   "on_sale": 247
   },
   {
    "name": "Oneness Boutique",
@@ -161,8 +161,8 @@
   {
    "name": "Notre",
    "status": "ok",
-   "items": 209,
-   "on_sale": 175
+   "items": 210,
+   "on_sale": 176
   },
   {
    "name": "Capsule",
@@ -222,7 +222,7 @@
    "name": "Stadium Goods",
    "status": "ok",
    "items": 375,
-   "on_sale": 314
+   "on_sale": 313
   },
   {
    "name": "Flight Club",
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 915,
-   "on_sale": 915
+   "items": 917,
+   "on_sale": 917
   },
   {
    "name": "Dope Kicks",
@@ -390,19 +390,19 @@
    "name": "Allbirds",
    "status": "ok",
    "items": 328,
-   "on_sale": 173
+   "on_sale": 174
   },
   {
    "name": "Vessi",
    "status": "ok",
-   "items": 161,
+   "items": 158,
    "on_sale": 0
   },
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 627,
-   "on_sale": 344
+   "items": 626,
+   "on_sale": 343
   },
   {
    "name": "Greats",
@@ -419,8 +419,8 @@
   {
    "name": "Oofos",
    "status": "ok",
-   "items": 34,
-   "on_sale": 34
+   "items": 33,
+   "on_sale": 33
   },
   {
    "name": "Crocs",
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16717,
-  "not_shoes": 9457,
-  "discounted": 5906,
-  "in_price_range": 4985,
-  "has_style_code": 4985,
+  "total": 16713,
+  "not_shoes": 9452,
+  "discounted": 5907,
+  "in_price_range": 4984,
+  "has_style_code": 4984,
   "priced": 0,
-  "waiting_for_budget": 4785,
+  "waiting_for_budget": 4784,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
