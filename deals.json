@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-26T21:35:40+0000",
- "scanned": 16703,
+ "updated": "2026-12-27T05:08:32+0000",
+ "scanned": 16689,
  "stores": [
   {
    "name": "Shoe Palace",
    "status": "ok",
-   "items": 992,
-   "on_sale": 989
+   "items": 991,
+   "on_sale": 988
   },
   {
    "name": "Kith",
    "status": "ok",
-   "items": 802,
-   "on_sale": 423
+   "items": 800,
+   "on_sale": 420
   },
   {
    "name": "Undefeated",
@@ -23,8 +23,8 @@
   {
    "name": "Bodega",
    "status": "ok",
-   "items": 85,
-   "on_sale": 85
+   "items": 83,
+   "on_sale": 83
   },
   {
    "name": "Concepts",
@@ -77,8 +77,8 @@
   {
    "name": "Sneakersnstuff",
    "status": "ok",
-   "items": 541,
-   "on_sale": 541
+   "items": 540,
+   "on_sale": 540
   },
   {
    "name": "BAIT",
@@ -149,7 +149,7 @@
   {
    "name": "Culture Kings US",
    "status": "ok",
-   "items": 962,
+   "items": 960,
    "on_sale": 0
   },
   {
@@ -161,8 +161,8 @@
   {
    "name": "Notre",
    "status": "ok",
-   "items": 208,
-   "on_sale": 174
+   "items": 207,
+   "on_sale": 173
   },
   {
    "name": "Capsule",
@@ -174,7 +174,7 @@
    "name": "Sneaker Junkies",
    "status": "ok",
    "items": 773,
-   "on_sale": 147
+   "on_sale": 146
   },
   {
    "name": "Hanon",
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 920,
-   "on_sale": 920
+   "items": 926,
+   "on_sale": 926
   },
   {
    "name": "Dope Kicks",
@@ -371,8 +371,8 @@
   {
    "name": "Reebok",
    "status": "ok",
-   "items": 998,
-   "on_sale": 998
+   "items": 999,
+   "on_sale": 999
   },
   {
    "name": "Under Armour",
@@ -389,20 +389,20 @@
   {
    "name": "Allbirds",
    "status": "ok",
-   "items": 328,
-   "on_sale": 174
+   "items": 326,
+   "on_sale": 172
   },
   {
    "name": "Vessi",
    "status": "ok",
-   "items": 153,
+   "items": 148,
    "on_sale": 0
   },
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 625,
-   "on_sale": 342
+   "items": 622,
+   "on_sale": 339
   },
   {
    "name": "Greats",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 316,
-   "on_sale": 316
+   "items": 314,
+   "on_sale": 314
   },
   {
    "name": "Teva",
@@ -622,18 +622,20 @@
   }
  ],
  "funnel": {
-  "total": 16703,
-  "not_shoes": 9446,
-  "discounted": 5910,
-  "in_price_range": 4989,
-  "has_style_code": 4989,
+  "total": 16689,
+  "not_shoes": 9438,
+  "discounted": 5909,
+  "in_price_range": 4993,
+  "has_style_code": 4993,
   "priced": 0,
-  "waiting_for_budget": 4989,
-  "no_stockx_match": 0,
+  "waiting_for_budget": 4793,
+  "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
   "profitable": 0
  },
- "lookup_errors": {},
+ "lookup_errors": {
+  "HTTP 401: {\n  \"error\": {\n    \"type\": \"user-or-token-not-found\",\n    \"message\": \"User was not found or authentication token is not valid\"\n  }\n}": 200
+ },
  "deals": []
 }
