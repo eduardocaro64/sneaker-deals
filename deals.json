@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T05:08:32+0000",
- "scanned": 16689,
+ "updated": "2026-12-27T12:55:27+0000",
+ "scanned": 16709,
  "stores": [
   {
    "name": "Shoe Palace",
@@ -149,7 +149,7 @@
   {
    "name": "Culture Kings US",
    "status": "ok",
-   "items": 960,
+   "items": 961,
    "on_sale": 0
   },
   {
@@ -161,8 +161,8 @@
   {
    "name": "Notre",
    "status": "ok",
-   "items": 207,
-   "on_sale": 173
+   "items": 206,
+   "on_sale": 172
   },
   {
    "name": "Capsule",
@@ -395,14 +395,14 @@
   {
    "name": "Vessi",
    "status": "ok",
-   "items": 148,
+   "items": 146,
    "on_sale": 0
   },
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 622,
-   "on_sale": 339
+   "items": 642,
+   "on_sale": 351
   },
   {
    "name": "Greats",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 314,
-   "on_sale": 314
+   "items": 316,
+   "on_sale": 316
   },
   {
    "name": "Teva",
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16689,
-  "not_shoes": 9438,
-  "discounted": 5909,
-  "in_price_range": 4993,
-  "has_style_code": 4993,
+  "total": 16709,
+  "not_shoes": 9466,
+  "discounted": 5901,
+  "in_price_range": 4983,
+  "has_style_code": 4983,
   "priced": 0,
-  "waiting_for_budget": 4793,
+  "waiting_for_budget": 4783,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
