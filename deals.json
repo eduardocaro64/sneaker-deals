@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T11:03:03+0000",
- "scanned": 16635,
+ "updated": "2026-12-28T22:13:08+0000",
+ "scanned": 16668,
  "stores": [
   {
    "name": "Shoe Palace",
@@ -11,14 +11,14 @@
   {
    "name": "Kith",
    "status": "ok",
-   "items": 767,
-   "on_sale": 399
+   "items": 768,
+   "on_sale": 395
   },
   {
    "name": "Undefeated",
    "status": "ok",
-   "items": 389,
-   "on_sale": 386
+   "items": 388,
+   "on_sale": 385
   },
   {
    "name": "Bodega",
@@ -41,8 +41,8 @@
   {
    "name": "Sneaker Politics",
    "status": "ok",
-   "items": 1000,
-   "on_sale": 1000
+   "items": 996,
+   "on_sale": 996
   },
   {
    "name": "Social Status",
@@ -89,8 +89,8 @@
   {
    "name": "Lapstone and Hammer",
    "status": "ok",
-   "items": 252,
-   "on_sale": 247
+   "items": 253,
+   "on_sale": 248
   },
   {
    "name": "Oneness Boutique",
@@ -101,8 +101,8 @@
   {
    "name": "Burn Rubber",
    "status": "ok",
-   "items": 87,
-   "on_sale": 86
+   "items": 86,
+   "on_sale": 85
   },
   {
    "name": "Trophy Room",
@@ -119,8 +119,8 @@
   {
    "name": "Rock City Kicks",
    "status": "ok",
-   "items": 388,
-   "on_sale": 382
+   "items": 386,
+   "on_sale": 380
   },
   {
    "name": "KicksCrew",
@@ -149,7 +149,7 @@
   {
    "name": "Culture Kings US",
    "status": "ok",
-   "items": 962,
+   "items": 1000,
    "on_sale": 0
   },
   {
@@ -161,8 +161,8 @@
   {
    "name": "Notre",
    "status": "ok",
-   "items": 199,
-   "on_sale": 165
+   "items": 198,
+   "on_sale": 164
   },
   {
    "name": "Capsule",
@@ -192,7 +192,7 @@
    "name": "Dtlr",
    "status": "ok",
    "items": 1000,
-   "on_sale": 917
+   "on_sale": 916
   },
   {
    "name": "Jimmy Jazz",
@@ -222,7 +222,7 @@
    "name": "Stadium Goods",
    "status": "ok",
    "items": 373,
-   "on_sale": 313
+   "on_sale": 314
   },
   {
    "name": "Flight Club",
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 925,
-   "on_sale": 925
+   "items": 927,
+   "on_sale": 927
   },
   {
    "name": "Dope Kicks",
@@ -329,8 +329,8 @@
   {
    "name": "Altra",
    "status": "ok",
-   "items": 31,
-   "on_sale": 27
+   "items": 32,
+   "on_sale": 28
   },
   {
    "name": "Topo Athletic",
@@ -389,20 +389,20 @@
   {
    "name": "Allbirds",
    "status": "ok",
-   "items": 322,
-   "on_sale": 170
+   "items": 320,
+   "on_sale": 169
   },
   {
    "name": "Vessi",
    "status": "ok",
-   "items": 144,
+   "items": 147,
    "on_sale": 0
   },
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 634,
-   "on_sale": 343
+   "items": 628,
+   "on_sale": 338
   },
   {
    "name": "Greats",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 310,
-   "on_sale": 310
+   "items": 314,
+   "on_sale": 314
   },
   {
    "name": "Teva",
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16635,
-  "not_shoes": 9448,
-  "discounted": 5862,
-  "in_price_range": 4951,
-  "has_style_code": 4951,
+  "total": 16668,
+  "not_shoes": 9454,
+  "discounted": 5842,
+  "in_price_range": 4940,
+  "has_style_code": 4940,
   "priced": 0,
-  "waiting_for_budget": 4751,
+  "waiting_for_budget": 4740,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
