@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T19:31:26+0000",
- "scanned": 16676,
+ "updated": "2026-12-28T00:49:36+0000",
+ "scanned": 16655,
  "stores": [
   {
    "name": "Shoe Palace",
@@ -11,14 +11,14 @@
   {
    "name": "Kith",
    "status": "ok",
-   "items": 781,
-   "on_sale": 411
+   "items": 773,
+   "on_sale": 405
   },
   {
    "name": "Undefeated",
    "status": "ok",
-   "items": 390,
-   "on_sale": 387
+   "items": 389,
+   "on_sale": 386
   },
   {
    "name": "Bodega",
@@ -149,7 +149,7 @@
   {
    "name": "Culture Kings US",
    "status": "ok",
-   "items": 962,
+   "items": 963,
    "on_sale": 0
   },
   {
@@ -161,8 +161,8 @@
   {
    "name": "Notre",
    "status": "ok",
-   "items": 205,
-   "on_sale": 171
+   "items": 202,
+   "on_sale": 168
   },
   {
    "name": "Capsule",
@@ -173,7 +173,7 @@
   {
    "name": "Sneaker Junkies",
    "status": "ok",
-   "items": 773,
+   "items": 772,
    "on_sale": 146
   },
   {
@@ -221,7 +221,7 @@
   {
    "name": "Stadium Goods",
    "status": "ok",
-   "items": 374,
+   "items": 373,
    "on_sale": 313
   },
   {
@@ -389,8 +389,8 @@
   {
    "name": "Allbirds",
    "status": "ok",
-   "items": 326,
-   "on_sale": 173
+   "items": 323,
+   "on_sale": 170
   },
   {
    "name": "Vessi",
@@ -401,8 +401,8 @@
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 636,
-   "on_sale": 345
+   "items": 634,
+   "on_sale": 343
   },
   {
    "name": "Greats",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 315,
-   "on_sale": 315
+   "items": 312,
+   "on_sale": 312
   },
   {
    "name": "Teva",
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16676,
-  "not_shoes": 9446,
-  "discounted": 5888,
-  "in_price_range": 4974,
-  "has_style_code": 4974,
+  "total": 16655,
+  "not_shoes": 9445,
+  "discounted": 5873,
+  "in_price_range": 4960,
+  "has_style_code": 4960,
   "priced": 0,
-  "waiting_for_budget": 4774,
+  "waiting_for_budget": 4760,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
