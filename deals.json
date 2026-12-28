@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-28T00:49:36+0000",
- "scanned": 16655,
+ "updated": "2026-12-28T11:03:03+0000",
+ "scanned": 16635,
  "stores": [
   {
    "name": "Shoe Palace",
    "status": "ok",
-   "items": 992,
-   "on_sale": 989
+   "items": 991,
+   "on_sale": 988
   },
   {
    "name": "Kith",
    "status": "ok",
-   "items": 773,
-   "on_sale": 405
+   "items": 767,
+   "on_sale": 399
   },
   {
    "name": "Undefeated",
@@ -71,14 +71,14 @@
   {
    "name": "Packer Shoes",
    "status": "ok",
-   "items": 499,
-   "on_sale": 493
+   "items": 498,
+   "on_sale": 492
   },
   {
    "name": "Sneakersnstuff",
    "status": "ok",
-   "items": 535,
-   "on_sale": 535
+   "items": 534,
+   "on_sale": 534
   },
   {
    "name": "BAIT",
@@ -149,7 +149,7 @@
   {
    "name": "Culture Kings US",
    "status": "ok",
-   "items": 963,
+   "items": 962,
    "on_sale": 0
   },
   {
@@ -161,8 +161,8 @@
   {
    "name": "Notre",
    "status": "ok",
-   "items": 202,
-   "on_sale": 168
+   "items": 199,
+   "on_sale": 165
   },
   {
    "name": "Capsule",
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 926,
-   "on_sale": 926
+   "items": 925,
+   "on_sale": 925
   },
   {
    "name": "Dope Kicks",
@@ -389,13 +389,13 @@
   {
    "name": "Allbirds",
    "status": "ok",
-   "items": 323,
+   "items": 322,
    "on_sale": 170
   },
   {
    "name": "Vessi",
    "status": "ok",
-   "items": 146,
+   "items": 144,
    "on_sale": 0
   },
   {
@@ -413,8 +413,8 @@
   {
    "name": "Koio",
    "status": "ok",
-   "items": 102,
-   "on_sale": 87
+   "items": 101,
+   "on_sale": 86
   },
   {
    "name": "Oofos",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 312,
-   "on_sale": 312
+   "items": 310,
+   "on_sale": 310
   },
   {
    "name": "Teva",
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16655,
-  "not_shoes": 9445,
-  "discounted": 5873,
-  "in_price_range": 4960,
-  "has_style_code": 4960,
+  "total": 16635,
+  "not_shoes": 9448,
+  "discounted": 5862,
+  "in_price_range": 4951,
+  "has_style_code": 4951,
   "priced": 0,
-  "waiting_for_budget": 4760,
+  "waiting_for_budget": 4751,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
