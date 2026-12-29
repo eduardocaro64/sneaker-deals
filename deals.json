@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T17:02:59+0000",
- "scanned": 16713,
+ "updated": "2026-12-29T23:19:15+0000",
+ "scanned": 16736,
  "stores": [
   {
    "name": "Shoe Palace",
@@ -11,8 +11,8 @@
   {
    "name": "Kith",
    "status": "ok",
-   "items": 757,
-   "on_sale": 387
+   "items": 758,
+   "on_sale": 383
   },
   {
    "name": "Undefeated",
@@ -77,8 +77,8 @@
   {
    "name": "Sneakersnstuff",
    "status": "ok",
-   "items": 587,
-   "on_sale": 587
+   "items": 585,
+   "on_sale": 585
   },
   {
    "name": "BAIT",
@@ -101,8 +101,8 @@
   {
    "name": "Burn Rubber",
    "status": "ok",
-   "items": 86,
-   "on_sale": 85
+   "items": 87,
+   "on_sale": 86
   },
   {
    "name": "Trophy Room",
@@ -173,8 +173,8 @@
   {
    "name": "Sneaker Junkies",
    "status": "ok",
-   "items": 776,
-   "on_sale": 141
+   "items": 784,
+   "on_sale": 142
   },
   {
    "name": "Hanon",
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 928,
-   "on_sale": 928
+   "items": 925,
+   "on_sale": 925
   },
   {
    "name": "Dope Kicks",
@@ -395,13 +395,13 @@
   {
    "name": "Vessi",
    "status": "ok",
-   "items": 148,
+   "items": 153,
    "on_sale": 0
   },
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 627,
+   "items": 628,
    "on_sale": 339
   },
   {
@@ -419,8 +419,8 @@
   {
    "name": "Oofos",
    "status": "ok",
-   "items": 33,
-   "on_sale": 33
+   "items": 32,
+   "on_sale": 32
   },
   {
    "name": "Crocs",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 311,
-   "on_sale": 311
+   "items": 324,
+   "on_sale": 324
   },
   {
    "name": "Teva",
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16713,
-  "not_shoes": 9459,
-  "discounted": 5882,
-  "in_price_range": 4895,
-  "has_style_code": 4895,
+  "total": 16736,
+  "not_shoes": 9461,
+  "discounted": 5887,
+  "in_price_range": 4901,
+  "has_style_code": 4901,
   "priced": 0,
-  "waiting_for_budget": 4695,
+  "waiting_for_budget": 4701,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
