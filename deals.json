@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-28T22:13:08+0000",
- "scanned": 16668,
+ "updated": "2026-12-29T06:40:53+0000",
+ "scanned": 16656,
  "stores": [
   {
    "name": "Shoe Palace",
    "status": "ok",
-   "items": 991,
-   "on_sale": 988
+   "items": 992,
+   "on_sale": 989
   },
   {
    "name": "Kith",
    "status": "ok",
-   "items": 768,
-   "on_sale": 395
+   "items": 759,
+   "on_sale": 388
   },
   {
    "name": "Undefeated",
@@ -41,14 +41,14 @@
   {
    "name": "Sneaker Politics",
    "status": "ok",
-   "items": 996,
-   "on_sale": 996
+   "items": 1000,
+   "on_sale": 1000
   },
   {
    "name": "Social Status",
    "status": "ok",
-   "items": 469,
-   "on_sale": 459
+   "items": 468,
+   "on_sale": 458
   },
   {
    "name": "Atmos USA",
@@ -89,8 +89,8 @@
   {
    "name": "Lapstone and Hammer",
    "status": "ok",
-   "items": 253,
-   "on_sale": 248
+   "items": 252,
+   "on_sale": 247
   },
   {
    "name": "Oneness Boutique",
@@ -161,8 +161,8 @@
   {
    "name": "Notre",
    "status": "ok",
-   "items": 198,
-   "on_sale": 164
+   "items": 196,
+   "on_sale": 162
   },
   {
    "name": "Capsule",
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 927,
-   "on_sale": 927
+   "items": 929,
+   "on_sale": 929
   },
   {
    "name": "Dope Kicks",
@@ -329,8 +329,8 @@
   {
    "name": "Altra",
    "status": "ok",
-   "items": 32,
-   "on_sale": 28
+   "items": 31,
+   "on_sale": 27
   },
   {
    "name": "Topo Athletic",
@@ -395,14 +395,14 @@
   {
    "name": "Vessi",
    "status": "ok",
-   "items": 147,
+   "items": 144,
    "on_sale": 0
   },
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 628,
-   "on_sale": 338
+   "items": 627,
+   "on_sale": 339
   },
   {
    "name": "Greats",
@@ -413,8 +413,8 @@
   {
    "name": "Koio",
    "status": "ok",
-   "items": 101,
-   "on_sale": 86
+   "items": 103,
+   "on_sale": 88
   },
   {
    "name": "Oofos",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 314,
-   "on_sale": 314
+   "items": 311,
+   "on_sale": 311
   },
   {
    "name": "Teva",
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16668,
-  "not_shoes": 9454,
-  "discounted": 5842,
-  "in_price_range": 4940,
-  "has_style_code": 4940,
+  "total": 16656,
+  "not_shoes": 9460,
+  "discounted": 5826,
+  "in_price_range": 4888,
+  "has_style_code": 4888,
   "priced": 0,
-  "waiting_for_budget": 4740,
+  "waiting_for_budget": 4688,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
