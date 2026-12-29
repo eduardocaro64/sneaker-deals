@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T06:40:53+0000",
- "scanned": 16656,
+ "updated": "2026-12-29T17:02:59+0000",
+ "scanned": 16713,
  "stores": [
   {
    "name": "Shoe Palace",
@@ -11,8 +11,8 @@
   {
    "name": "Kith",
    "status": "ok",
-   "items": 759,
-   "on_sale": 388
+   "items": 757,
+   "on_sale": 387
   },
   {
    "name": "Undefeated",
@@ -77,8 +77,8 @@
   {
    "name": "Sneakersnstuff",
    "status": "ok",
-   "items": 534,
-   "on_sale": 534
+   "items": 587,
+   "on_sale": 587
   },
   {
    "name": "BAIT",
@@ -161,8 +161,8 @@
   {
    "name": "Notre",
    "status": "ok",
-   "items": 196,
-   "on_sale": 162
+   "items": 194,
+   "on_sale": 161
   },
   {
    "name": "Capsule",
@@ -173,8 +173,8 @@
   {
    "name": "Sneaker Junkies",
    "status": "ok",
-   "items": 772,
-   "on_sale": 146
+   "items": 776,
+   "on_sale": 141
   },
   {
    "name": "Hanon",
@@ -192,7 +192,7 @@
    "name": "Dtlr",
    "status": "ok",
    "items": 1000,
-   "on_sale": 916
+   "on_sale": 915
   },
   {
    "name": "Jimmy Jazz",
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 929,
-   "on_sale": 929
+   "items": 928,
+   "on_sale": 928
   },
   {
    "name": "Dope Kicks",
@@ -329,8 +329,8 @@
   {
    "name": "Altra",
    "status": "ok",
-   "items": 31,
-   "on_sale": 27
+   "items": 32,
+   "on_sale": 28
   },
   {
    "name": "Topo Athletic",
@@ -389,13 +389,13 @@
   {
    "name": "Allbirds",
    "status": "ok",
-   "items": 320,
+   "items": 321,
    "on_sale": 169
   },
   {
    "name": "Vessi",
    "status": "ok",
-   "items": 144,
+   "items": 148,
    "on_sale": 0
   },
   {
@@ -413,8 +413,8 @@
   {
    "name": "Koio",
    "status": "ok",
-   "items": 103,
-   "on_sale": 88
+   "items": 102,
+   "on_sale": 87
   },
   {
    "name": "Oofos",
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16656,
-  "not_shoes": 9460,
-  "discounted": 5826,
-  "in_price_range": 4888,
-  "has_style_code": 4888,
+  "total": 16713,
+  "not_shoes": 9459,
+  "discounted": 5882,
+  "in_price_range": 4895,
+  "has_style_code": 4895,
   "priced": 0,
-  "waiting_for_budget": 4688,
+  "waiting_for_budget": 4695,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
