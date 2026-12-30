@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T23:19:15+0000",
- "scanned": 16736,
+ "updated": "2026-12-30T05:45:37+0000",
+ "scanned": 16700,
  "stores": [
   {
    "name": "Shoe Palace",
@@ -11,20 +11,20 @@
   {
    "name": "Kith",
    "status": "ok",
-   "items": 758,
-   "on_sale": 383
+   "items": 755,
+   "on_sale": 381
   },
   {
    "name": "Undefeated",
    "status": "ok",
-   "items": 388,
-   "on_sale": 385
+   "items": 386,
+   "on_sale": 383
   },
   {
    "name": "Bodega",
    "status": "ok",
-   "items": 83,
-   "on_sale": 83
+   "items": 80,
+   "on_sale": 80
   },
   {
    "name": "Concepts",
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 925,
-   "on_sale": 925
+   "items": 924,
+   "on_sale": 924
   },
   {
    "name": "Dope Kicks",
@@ -389,13 +389,13 @@
   {
    "name": "Allbirds",
    "status": "ok",
-   "items": 321,
-   "on_sale": 169
+   "items": 319,
+   "on_sale": 168
   },
   {
    "name": "Vessi",
    "status": "ok",
-   "items": 153,
+   "items": 128,
    "on_sale": 0
   },
   {
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16736,
-  "not_shoes": 9461,
-  "discounted": 5887,
-  "in_price_range": 4901,
-  "has_style_code": 4901,
+  "total": 16700,
+  "not_shoes": 9443,
+  "discounted": 5876,
+  "in_price_range": 4887,
+  "has_style_code": 4887,
   "priced": 0,
-  "waiting_for_budget": 4701,
+  "waiting_for_budget": 4687,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
