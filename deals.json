@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-30T05:45:37+0000",
- "scanned": 16700,
+ "updated": "2026-12-30T13:56:02+0000",
+ "scanned": 16703,
  "stores": [
   {
    "name": "Shoe Palace",
    "status": "ok",
-   "items": 992,
-   "on_sale": 989
+   "items": 993,
+   "on_sale": 990
   },
   {
    "name": "Kith",
    "status": "ok",
-   "items": 755,
-   "on_sale": 381
+   "items": 752,
+   "on_sale": 380
   },
   {
    "name": "Undefeated",
@@ -77,8 +77,8 @@
   {
    "name": "Sneakersnstuff",
    "status": "ok",
-   "items": 585,
-   "on_sale": 585
+   "items": 590,
+   "on_sale": 590
   },
   {
    "name": "BAIT",
@@ -119,8 +119,8 @@
   {
    "name": "Rock City Kicks",
    "status": "ok",
-   "items": 386,
-   "on_sale": 380
+   "items": 385,
+   "on_sale": 379
   },
   {
    "name": "KicksCrew",
@@ -221,7 +221,7 @@
   {
    "name": "Stadium Goods",
    "status": "ok",
-   "items": 373,
+   "items": 374,
    "on_sale": 314
   },
   {
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 924,
-   "on_sale": 924
+   "items": 926,
+   "on_sale": 925
   },
   {
    "name": "Dope Kicks",
@@ -329,8 +329,8 @@
   {
    "name": "Altra",
    "status": "ok",
-   "items": 32,
-   "on_sale": 28
+   "items": 31,
+   "on_sale": 27
   },
   {
    "name": "Topo Athletic",
@@ -389,8 +389,8 @@
   {
    "name": "Allbirds",
    "status": "ok",
-   "items": 319,
-   "on_sale": 168
+   "items": 322,
+   "on_sale": 169
   },
   {
    "name": "Vessi",
@@ -401,8 +401,8 @@
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 628,
-   "on_sale": 339
+   "items": 629,
+   "on_sale": 340
   },
   {
    "name": "Greats",
@@ -419,8 +419,8 @@
   {
    "name": "Oofos",
    "status": "ok",
-   "items": 32,
-   "on_sale": 32
+   "items": 31,
+   "on_sale": 31
   },
   {
    "name": "Crocs",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 324,
-   "on_sale": 324
+   "items": 320,
+   "on_sale": 320
   },
   {
    "name": "Teva",
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16700,
-  "not_shoes": 9443,
-  "discounted": 5876,
-  "in_price_range": 4887,
-  "has_style_code": 4887,
+  "total": 16703,
+  "not_shoes": 9437,
+  "discounted": 5884,
+  "in_price_range": 4893,
+  "has_style_code": 4893,
   "priced": 0,
-  "waiting_for_budget": 4687,
+  "waiting_for_budget": 4693,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
