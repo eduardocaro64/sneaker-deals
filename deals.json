@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-30T21:10:07+0000",
- "scanned": 16728,
+ "updated": "2026-12-31T05:46:39+0000",
+ "scanned": 16716,
  "stores": [
   {
    "name": "Shoe Palace",
    "status": "ok",
-   "items": 993,
-   "on_sale": 990
+   "items": 992,
+   "on_sale": 989
   },
   {
    "name": "Kith",
    "status": "ok",
-   "items": 783,
-   "on_sale": 377
+   "items": 779,
+   "on_sale": 373
   },
   {
    "name": "Undefeated",
@@ -41,7 +41,7 @@
   {
    "name": "Sneaker Politics",
    "status": "ok",
-   "items": 999,
+   "items": 1000,
    "on_sale": 999
   },
   {
@@ -77,8 +77,8 @@
   {
    "name": "Sneakersnstuff",
    "status": "ok",
-   "items": 585,
-   "on_sale": 585
+   "items": 582,
+   "on_sale": 582
   },
   {
    "name": "BAIT",
@@ -101,8 +101,8 @@
   {
    "name": "Burn Rubber",
    "status": "ok",
-   "items": 86,
-   "on_sale": 85
+   "items": 87,
+   "on_sale": 86
   },
   {
    "name": "Trophy Room",
@@ -221,7 +221,7 @@
   {
    "name": "Stadium Goods",
    "status": "ok",
-   "items": 373,
+   "items": 374,
    "on_sale": 314
   },
   {
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 925,
-   "on_sale": 924
+   "items": 924,
+   "on_sale": 923
   },
   {
    "name": "Dope Kicks",
@@ -371,8 +371,8 @@
   {
    "name": "Reebok",
    "status": "ok",
-   "items": 999,
-   "on_sale": 999
+   "items": 997,
+   "on_sale": 997
   },
   {
    "name": "Under Armour",
@@ -395,14 +395,14 @@
   {
    "name": "Vessi",
    "status": "ok",
-   "items": 124,
+   "items": 126,
    "on_sale": 0
   },
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 627,
-   "on_sale": 339
+   "items": 626,
+   "on_sale": 338
   },
   {
    "name": "Greats",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 326,
-   "on_sale": 326
+   "items": 321,
+   "on_sale": 321
   },
   {
    "name": "Teva",
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16728,
-  "not_shoes": 9475,
-  "discounted": 5890,
-  "in_price_range": 4901,
-  "has_style_code": 4901,
+  "total": 16716,
+  "not_shoes": 9483,
+  "discounted": 5868,
+  "in_price_range": 4893,
+  "has_style_code": 4893,
   "priced": 0,
-  "waiting_for_budget": 4701,
+  "waiting_for_budget": 4693,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
