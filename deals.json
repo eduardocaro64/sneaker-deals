@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T05:46:39+0000",
- "scanned": 16716,
+ "updated": "2026-12-31T14:11:31+0000",
+ "scanned": 16703,
  "stores": [
   {
    "name": "Shoe Palace",
@@ -11,7 +11,7 @@
   {
    "name": "Kith",
    "status": "ok",
-   "items": 779,
+   "items": 777,
    "on_sale": 373
   },
   {
@@ -65,8 +65,8 @@
   {
    "name": "A Ma Maniere",
    "status": "ok",
-   "items": 246,
-   "on_sale": 28
+   "items": 245,
+   "on_sale": 27
   },
   {
    "name": "Packer Shoes",
@@ -77,8 +77,8 @@
   {
    "name": "Sneakersnstuff",
    "status": "ok",
-   "items": 582,
-   "on_sale": 582
+   "items": 581,
+   "on_sale": 581
   },
   {
    "name": "BAIT",
@@ -119,8 +119,8 @@
   {
    "name": "Rock City Kicks",
    "status": "ok",
-   "items": 386,
-   "on_sale": 380
+   "items": 391,
+   "on_sale": 385
   },
   {
    "name": "KicksCrew",
@@ -161,7 +161,7 @@
   {
    "name": "Notre",
    "status": "ok",
-   "items": 193,
+   "items": 192,
    "on_sale": 161
   },
   {
@@ -245,8 +245,8 @@
   {
    "name": "Slam Jam",
    "status": "ok",
-   "items": 924,
-   "on_sale": 923
+   "items": 919,
+   "on_sale": 918
   },
   {
    "name": "Dope Kicks",
@@ -371,8 +371,8 @@
   {
    "name": "Reebok",
    "status": "ok",
-   "items": 997,
-   "on_sale": 997
+   "items": 999,
+   "on_sale": 999
   },
   {
    "name": "Under Armour",
@@ -395,14 +395,14 @@
   {
    "name": "Vessi",
    "status": "ok",
-   "items": 126,
+   "items": 125,
    "on_sale": 0
   },
   {
    "name": "Rothys",
    "status": "ok",
-   "items": 626,
-   "on_sale": 338
+   "items": 624,
+   "on_sale": 337
   },
   {
    "name": "Greats",
@@ -419,8 +419,8 @@
   {
    "name": "Oofos",
    "status": "ok",
-   "items": 31,
-   "on_sale": 31
+   "items": 29,
+   "on_sale": 29
   },
   {
    "name": "Crocs",
@@ -467,8 +467,8 @@
   {
    "name": "Keen",
    "status": "ok",
-   "items": 321,
-   "on_sale": 321
+   "items": 316,
+   "on_sale": 316
   },
   {
    "name": "Teva",
@@ -622,13 +622,13 @@
   }
  ],
  "funnel": {
-  "total": 16716,
-  "not_shoes": 9483,
+  "total": 16703,
+  "not_shoes": 9474,
   "discounted": 5868,
-  "in_price_range": 4893,
-  "has_style_code": 4893,
+  "in_price_range": 4894,
+  "has_style_code": 4894,
   "priced": 0,
-  "waiting_for_budget": 4693,
+  "waiting_for_budget": 4694,
   "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
