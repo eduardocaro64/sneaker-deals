@@ -1,54 +1,54 @@
 {
- "updated": "2027-01-01T17:13:38+0000",
- "scanned": 0,
+ "updated": "2027-01-01T23:26:27+0000",
+ "scanned": 16714,
  "stores": [
   {
    "name": "Shoe Palace",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 991,
+   "on_sale": 988
   },
   {
    "name": "Kith",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 770,
+   "on_sale": 369
   },
   {
    "name": "Undefeated",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 385,
+   "on_sale": 382
   },
   {
    "name": "Bodega",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 80,
+   "on_sale": 80
   },
   {
    "name": "Concepts",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 39,
+   "on_sale": 39
   },
   {
    "name": "Extra Butter",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 1000,
+   "on_sale": 965
   },
   {
    "name": "Sneaker Politics",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 1000,
+   "on_sale": 999
   },
   {
    "name": "Social Status",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 468,
+   "on_sale": 458
   },
   {
    "name": "Atmos USA",
@@ -64,21 +64,21 @@
   },
   {
    "name": "A Ma Maniere",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 245,
+   "on_sale": 27
   },
   {
    "name": "Packer Shoes",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 497,
+   "on_sale": 491
   },
   {
    "name": "Sneakersnstuff",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 578,
+   "on_sale": 578
   },
   {
    "name": "BAIT",
@@ -88,21 +88,21 @@
   },
   {
    "name": "Lapstone and Hammer",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 252,
+   "on_sale": 247
   },
   {
    "name": "Oneness Boutique",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 1000,
+   "on_sale": 5
   },
   {
    "name": "Burn Rubber",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 93,
+   "on_sale": 92
   },
   {
    "name": "Trophy Room",
@@ -118,9 +118,9 @@
   },
   {
    "name": "Rock City Kicks",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 406,
+   "on_sale": 400
   },
   {
    "name": "KicksCrew",
@@ -148,8 +148,8 @@
   },
   {
    "name": "Culture Kings US",
-   "status": "empty",
-   "items": 0,
+   "status": "ok",
+   "items": 1000,
    "on_sale": 0
   },
   {
@@ -160,9 +160,9 @@
   },
   {
    "name": "Notre",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 190,
+   "on_sale": 159
   },
   {
    "name": "Capsule",
@@ -172,9 +172,9 @@
   },
   {
    "name": "Sneaker Junkies",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 785,
+   "on_sale": 143
   },
   {
    "name": "Hanon",
@@ -190,9 +190,9 @@
   },
   {
    "name": "Dtlr",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 1000,
+   "on_sale": 915
   },
   {
    "name": "Jimmy Jazz",
@@ -220,9 +220,9 @@
   },
   {
    "name": "Stadium Goods",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 374,
+   "on_sale": 313
   },
   {
    "name": "Flight Club",
@@ -244,9 +244,9 @@
   },
   {
    "name": "Slam Jam",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 918,
+   "on_sale": 918
   },
   {
    "name": "Dope Kicks",
@@ -328,9 +328,9 @@
   },
   {
    "name": "Altra",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 32,
+   "on_sale": 28
   },
   {
    "name": "Topo Athletic",
@@ -370,9 +370,9 @@
   },
   {
    "name": "Reebok",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 999,
+   "on_sale": 999
   },
   {
    "name": "Under Armour",
@@ -388,39 +388,39 @@
   },
   {
    "name": "Allbirds",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 320,
+   "on_sale": 168
   },
   {
    "name": "Vessi",
-   "status": "empty",
-   "items": 0,
+   "status": "ok",
+   "items": 124,
    "on_sale": 0
   },
   {
    "name": "Rothys",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 635,
+   "on_sale": 344
   },
   {
    "name": "Greats",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 93,
+   "on_sale": 2
   },
   {
    "name": "Koio",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 103,
+   "on_sale": 88
   },
   {
    "name": "Oofos",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 28,
+   "on_sale": 28
   },
   {
    "name": "Crocs",
@@ -466,9 +466,9 @@
   },
   {
    "name": "Keen",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 314,
+   "on_sale": 314
   },
   {
    "name": "Teva",
@@ -478,9 +478,9 @@
   },
   {
    "name": "CCS",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 1000,
+   "on_sale": 1000
   },
   {
    "name": "Tactics",
@@ -514,9 +514,9 @@
   },
   {
    "name": "Daddies Board Shop",
-   "status": "empty",
-   "items": 0,
-   "on_sale": 0
+   "status": "ok",
+   "items": 995,
+   "on_sale": 995
   },
   {
    "name": "Nordstrom Rack",
@@ -622,18 +622,20 @@
   }
  ],
  "funnel": {
-  "total": 0,
-  "not_shoes": 0,
-  "discounted": 0,
-  "in_price_range": 0,
-  "has_style_code": 0,
+  "total": 16714,
+  "not_shoes": 9483,
+  "discounted": 5876,
+  "in_price_range": 4906,
+  "has_style_code": 4906,
   "priced": 0,
-  "waiting_for_budget": 0,
-  "no_stockx_match": 0,
+  "waiting_for_budget": 4706,
+  "no_stockx_match": 200,
   "too_few_sales": 0,
   "not_profitable": 0,
   "profitable": 0
  },
- "lookup_errors": {},
+ "lookup_errors": {
+  "HTTP 401: {\n  \"error\": {\n    \"type\": \"user-or-token-not-found\",\n    \"message\": \"User was not found or authentication token is not valid\"\n  }\n}": 200
+ },
  "deals": []
 }
